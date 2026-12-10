@@ -645,8 +645,56 @@ html.gxlock{overflow:hidden}
 @media (prefers-reduced-motion:reduce){.dsheet,.dsc,.prod.o{transition:none}}
 @media (max-width:600px){.own{grid-template-columns:1fr}.dgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.prod.o .pic{height:92px}.dcta .dbt{width:100%}.dcta .btn{flex:1 1 100%;text-align:center;justify-content:center}}
 @media print{.draft,.xl.mine .sheet{display:none!important}}
+
+/* ---------- scaffali per tipo di lavoro, loghi veri, schede cliccabili ---------- */
+.glogo{display:block;width:84px;height:84px;border-radius:18px;margin:0 0 16px;border:1px solid var(--n3);object-fit:cover;background:#0A1422}
+.gpts{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.gpts li{background:var(--n2);border:1px solid var(--n3);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:6px}
+.gpts b{font-family:CP;font-size:18px}
+.gpts span{color:var(--ne);font-size:15px}
+.gkbooks{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.gkb{display:grid;grid-template-columns:112px 1fr auto;align-items:center;gap:16px;background:var(--n2);border:1px solid var(--n3);border-radius:16px;padding:12px 16px 12px 12px;text-decoration:none;color:inherit;transition:transform .3s,border-color .3s}
+.gkb:hover{transform:translateY(-3px);border-color:var(--c)}
+.gkb .th{display:block;width:112px;aspect-ratio:16/10;border-radius:10px;overflow:hidden;background:#0A1422;border:1px solid var(--n3)}
+.gkb .th.lg{width:70px;aspect-ratio:1;justify-self:center}
+.gkb .th img{width:100%;height:100%;object-fit:cover;object-position:top left;display:block}
+.gkb .th.lg img{object-position:center}
+.gkb .tx{display:flex;flex-direction:column;gap:3px;min-width:0}
+.gkb b{font-family:CP;font-size:20px;line-height:1.15}
+.gkb .tx span{color:var(--ne);font-size:14px}
+.gkb em{font:normal 12px var(--mono);color:var(--c)}
+.gkb .ch{color:var(--c);font-size:22px}
+.gksites{display:flex;flex-wrap:wrap;gap:8px}
+.gksites a{font:13px var(--mono);color:var(--p);border:1px solid var(--n3);border-radius:999px;padding:7px 14px;text-decoration:none}
+.gksites a:hover{border-color:var(--c);color:var(--c)}
+.gwip{margin-top:22px}
+.gwip a{color:var(--c);font-weight:600}
+a.sv{display:flex;flex-direction:column;text-decoration:none;color:inherit;transition:transform .3s,border-color .3s}
+a.sv:hover{transform:translateY(-4px);border-color:var(--c)}
+a.sv p{flex:1}
+a.sv .go{margin-top:16px;color:var(--c);font-weight:600;font-size:14px}
+.logo .dv{font:500 11px/1 var(--mono);color:var(--c);border:1px solid rgba(79,216,235,.45);border-radius:6px;padding:3px 6px;margin-left:-2px;letter-spacing:.5px}
+.ac{padding:0;overflow:hidden;gap:0}
+.ac .acl{display:block;aspect-ratio:1;background:#0A1422;border-bottom:1px solid var(--n3);overflow:hidden}
+.ac .acl img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.ac:hover .acl img{transform:scale(1.04)}
+.ac .act{padding:18px 20px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card .f .art.lg img{object-position:center}
+.pcb .lnks{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:6px}
+.pcb .lnks .lnk{margin-top:0}
+@media(max-width:760px){
+ .gpts,.gkbooks{grid-template-columns:1fr}
+ .gkb{grid-template-columns:84px 1fr auto;gap:12px}
+ .gkb .th{width:84px}
+ .gkb .th.lg{width:60px}
+ .ac .act{padding:14px 14px 16px}
+}
+@media(max-width:420px){.logo{gap:6px}.logo svg{width:28px;height:28px}.logo .h{font-size:17px;letter-spacing:.5px}.logo .dv{font-size:10px;padding:2px 4px}header .btn{padding:10px 14px;font-size:14px}}
+@media(max-width:340px){.logo .dv{display:none}}
+@media(prefers-reduced-motion:reduce){a.sv,.gkb,.ac .acl img{transition:none}}
+@media(max-width:760px){.ag{grid-template-columns:1fr 1fr;gap:12px}.ac b{font-size:17px}}
 </style><script>document.documentElement.className+=" js"</script></head><body><canvas id="sky" aria-hidden="true"></canvas>
-<header><div class="w nav"><a class="logo" href="#top"><svg width="34" height="34" viewBox="0 0 120 120" role="img" aria-label="Tecnomante"><path d="M60 12 L90 86 L30 86 Z" fill="#EAF2F8"/><rect x="10" y="86" width="100" height="14" rx="7" fill="#4FD8EB"/><path d="M50 54 L59 61 L50 68" stroke="#0E1A2B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M64 69 L75 69" stroke="#0E1A2B" stroke-width="5" stroke-linecap="round"/><path d="M98 16 L101 26 L111 29 L101 32 L98 42 L95 32 L85 29 L95 26 Z" fill="#4FD8EB"/></svg><span class="h">TECNO<span>MANTE</span></span></a>
+<header><div class="w nav"><a class="logo" href="#top"><svg width="34" height="34" viewBox="0 0 120 120" role="img" aria-label="Tecnomante"><path d="M60 12 L90 86 L30 86 Z" fill="#EAF2F8"/><rect x="10" y="86" width="100" height="14" rx="7" fill="#4FD8EB"/><path d="M50 54 L59 61 L50 68" stroke="#0E1A2B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M64 69 L75 69" stroke="#0E1A2B" stroke-width="5" stroke-linecap="round"/><path d="M98 16 L101 26 L111 29 L101 32 L98 42 L95 32 L85 29 L95 26 Z" fill="#4FD8EB"/></svg><span class="h">TECNO<span>MANTE</span></span><span class="dv">dev</span></a>
 <nav class="links" aria-label="Sezioni"><a href="#grimorio">Grimorio</a><a href="#arcani">Arcani</a><a href="#laboratorio">Laboratorio</a><a href="#servizi">Servizi</a><a href="#lavori">Lavori</a><a href="#metodo">Metodo</a></nav>
 <a class="btn" href="#contatti">Parliamone</a></div></header>
 <main id="top">
@@ -654,7 +702,7 @@ html.gxlock{overflow:hidden}
 <div class="kick">&gt; tecnomante --sviluppo su misura</div>
 <h1><span class="ln"><span>Il cartomante legge il futuro.</span></span><span class="ln"><span>Il tecnomante lo programma.</span></span></h1>
 <div class="hg"><div>
-<p class="l">CRM, gestionali, app complesse e siti web costruiti attorno a come lavora la tua azienda. Qui non trovi promesse: trovi i gestionali veri, da aprire e sfogliare funzione per funzione.</p>
+<p class="l">CRM, gestionali, app complesse e siti web costruiti attorno a come lavora la tua azienda. Qui non trovi promesse: trovi i lavori veri, da aprire e sfogliare funzione per funzione.</p>
 <div class="ha"><a class="btn" href="#grimorio">Apri il grimorio</a><a class="btn g" href="#arcani">Pesca una carta</a></div>
 <p class="hint">Prova: scrivi <b>apri rama</b> nel terminale.</p></div>
 <div class="term" role="region" aria-label="Terminale del tecnomante">
@@ -667,15 +715,16 @@ html.gxlock{overflow:hidden}
 <div class="band" role="group" aria-label="Cose che abbiamo già costruito"><div class="bt"><span>CRM con briefing del giorno</span><span>pagamenti online</span><span>mappe e giri visita</span><span>cataloghi che si aggiornano da Excel</span><span>etichette in PDF</span><span>import da Danea</span><span>wallet ricaricabile</span><span>voto con link o QR</span><span>area clienti</span><span>carrello e ordine minimo</span><span>ricerca ricambi</span><span>provvigioni dai documenti</span><span aria-hidden="true">CRM con briefing del giorno</span><span aria-hidden="true">pagamenti online</span><span aria-hidden="true">mappe e giri visita</span><span aria-hidden="true">cataloghi che si aggiornano da Excel</span><span aria-hidden="true">etichette in PDF</span><span aria-hidden="true">import da Danea</span><span aria-hidden="true">wallet ricaricabile</span><span aria-hidden="true">voto con link o QR</span><span aria-hidden="true">area clienti</span><span aria-hidden="true">carrello e ordine minimo</span><span aria-hidden="true">ricerca ricambi</span><span aria-hidden="true">provvigioni dai documenti</span></div></div>
 
 <section id="grimorio" class="dots-bg"><span id="gestionali"></span><div class="w">
- <div class="sec-h reveal" data-emblem="book"><div class="k">Il grimorio</div><h2>Ogni gestionale è un libro. Ogni funzione, un incantesimo.</h2><p>Apri un libro e scendi: capitoli, funzioni, demo da provare. A ogni livello trovi cosa abbiamo costruito e cosa farebbe la stessa idea nella tua azienda.</p></div>
+ <div class="sec-h reveal" data-emblem="book"><div class="k">Il grimorio</div><h2>Ogni progetto è un libro. Ogni funzione, un incantesimo.</h2><p>Apri un libro e scendi: capitoli, funzioni, demo da provare. A ogni livello trovi cosa abbiamo costruito e cosa farebbe la stessa idea nella tua azienda.</p></div>
  <p class="gq" id="gql">Da dove parti? Scegli il problema che conosci meglio.</p>
  <div class="gprobs" id="gprobs" role="group" aria-labelledby="gql"></div>
- <label class="gsearch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="gsearch" type="search" placeholder="Oppure cerca: magazzino, provvigioni, garanzia" aria-label="Cerca una funzione nei gestionali" autocomplete="off" enterkeyhint="search"></label>
+ <label class="gsearch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="gsearch" type="search" placeholder="Oppure cerca: magazzino, pagamenti, app" aria-label="Cerca una funzione nei libri" autocomplete="off" enterkeyhint="search"></label>
  <div class="gfound" id="gfound" hidden aria-live="polite"></div>
  <div class="gtomes" id="gtomes"></div>
  <div class="gtomes sm" id="gtomes2"></div>
+ <p class="gq gwip">Sullo scaffale ci sono anche quattro progetti in costruzione, con i loro prototipi. <a href="#cantiere">Vai ai progetti in costruzione</a></p>
  <div class="gmapw"><p class="gq" id="gmapt"></p><div class="gmap" id="gmap"></div></div>
- <noscript><p class="glead">RAMA 2.0 (CRM commerciale e gestionale), Semi Store (assistenza e magazzino), Wise Italia (catalogo per rivenditori), Millyou (contest) e Pop Stop h24. Attiva JavaScript per sfogliarli funzione per funzione.</p></noscript>
+ <noscript><p class="glead">RAMA 2.0 (CRM commerciale e gestionale), Semi Store (assistenza e magazzino), Svuotami (marketplace con app per iPhone e Android), StimaVeloce (sito e piattaforma per i sinistri), Wise Italia (catalogo per rivenditori), Millyou (contest) e Pop Stop h24. Attiva JavaScript per sfogliarli funzione per funzione.</p></noscript>
 </div></section>
 
 
@@ -737,19 +786,19 @@ html.gxlock{overflow:hidden}
 </div></section>
 <section id="servizi"><div class="w"><div class="sec-h reveal" data-emblem="wand"><div class="k">Cosa facciamo</div><h2>Quattro incantesimi, un solo metodo.</h2><p>Partiamo dal problema, non dalla tecnologia. Poi costruiamo lo strumento giusto e restiamo al tuo fianco dopo la consegna.</p></div>
 <div class="svc">
-<div class="sv"><div class="ic">&gt; crm</div><h3>CRM e gestionali</h3><p>Clienti, preventivi, ordini, magazzino e scadenze in un unico posto, al posto di Excel ed email sparse.</p></div>
-<div class="sv"><div class="ic">&gt; app</div><h3>App complesse</h3><p>Marketplace, piattaforme con area clienti, pagamenti online e pannelli di gestione.</p></div>
-<div class="sv"><div class="ic">&gt; web</div><h3>Siti e cataloghi</h3><p>Siti veloci e curati, cataloghi per rivenditori e ordini online collegati ai tuoi dati.</p></div>
-<div class="sv"><div class="ic">&gt; care</div><h3>Assistenza</h3><p>Formazione, manutenzione e nuove funzioni quando l'azienda cresce. Non sparisci dai nostri radar.</p></div>
+<a class="sv" href="#g/tipo/crm"><div class="ic">&gt; crm</div><h3>CRM e gestionali</h3><p>Clienti, preventivi, ordini, magazzino e scadenze in un unico posto, al posto di Excel ed email sparse.</p><span class="go">Guarda i gestionali →</span></a>
+<a class="sv" href="#g/tipo/app"><div class="ic">&gt; app</div><h3>App complesse</h3><p>Marketplace, piattaforme con area clienti, pagamenti online e pannelli di gestione. Anche su App Store e Google Play.</p><span class="go">Guarda le app →</span></a>
+<a class="sv" href="#g/tipo/web"><div class="ic">&gt; web</div><h3>Siti e cataloghi</h3><p>Siti veloci e curati, cataloghi per rivenditori e ordini online collegati ai tuoi dati.</p><span class="go">Guarda siti e cataloghi →</span></a>
+<a class="sv" href="#g/tipo/care"><div class="ic">&gt; care</div><h3>Assistenza</h3><p>Formazione, manutenzione e nuove funzioni quando l'azienda cresce. Non sparisci dai nostri radar.</p><span class="go">Guarda come funziona →</span></a>
 </div></div></section>
 
 <section id="lavori" class="dots-bg"><div class="w"><div class="sec-h reveal" data-emblem="window"><div class="k">Lavori online</div><h2>Siti e app che puoi aprire adesso.</h2><p>Progetti pubblicati e in uso: le schermate sono quelle vere, clicca e guardali dal vivo.</p></div>
 <div class="pg"><article class="pc"><a class="shot" href="https://svuotami.com" target="_blank" rel="noopener"><span class="url">svuotami.com</span><img src="sito-svuotami.jpg" alt="Schermata di Svuotami" loading="lazy"></a>
-<div class="pcb"><div class="tag">App web · Marketplace</div><h3>Svuotami</h3><p>Marketplace dell'usato: fotografi cantina o garage, gli acquirenti scelgono cosa comprare. Pagamenti online, ritiro o consegna.</p><a class="lnk" href="https://svuotami.com" target="_blank" rel="noopener">Visita il sito →</a></div></article><article class="pc"><a class="shot" href="https://stimaveloce.it" target="_blank" rel="noopener"><span class="url">stimaveloce.it</span><img src="sito-stimaveloce.jpg" alt="Schermata di StimaVeloce" loading="lazy"></a>
-<div class="pcb"><div class="tag">Sito e piattaforma</div><h3>StimaVeloce</h3><p>Stima del danno, perizia e gestione del sinistro tutto online, con area clienti per seguire la pratica.</p><a class="lnk" href="https://stimaveloce.it" target="_blank" rel="noopener">Visita il sito →</a></div></article><article class="pc"><a class="shot" href="https://popstoph24.it" target="_blank" rel="noopener"><span class="url">popstoph24.it</span><img src="sito-popstop.jpg" alt="Schermata di Pop Stop h24" loading="lazy"></a>
-<div class="pcb"><div class="tag">Sito</div><h3>Pop Stop h24</h3><p>Sito del negozio con distributori automatici aperto 24 ore su 24 a Casavatore, con ordini sulle app di consegna.</p><a class="lnk" href="https://popstoph24.it" target="_blank" rel="noopener">Visita il sito →</a></div></article><article class="pc"><a class="shot" href="https://semistore.it" target="_blank" rel="noopener"><span class="url">semistore.it</span><img src="sito-semistore.jpg" alt="Schermata di Semi Store" loading="lazy"></a>
-<div class="pcb"><div class="tag">Sito ed e-commerce</div><h3>Semi Store</h3><p>Concessionario DEWALT per Lazio, Campania e Molise: catalogo, carrello, area clienti e richiesta di riparazione.</p><a class="lnk" href="https://semistore.it" target="_blank" rel="noopener">Visita il sito →</a></div></article><article class="pc"><a class="shot" href="https://wise.tecnomante.com" target="_blank" rel="noopener"><span class="url">Catalogo rivenditori</span><img src="sito-wise.jpg" alt="Schermata di Wise Italia" loading="lazy"></a>
-<div class="pcb"><div class="tag">Catalogo e ordini online</div><h3>Wise Italia</h3><p>Catalogo digitale per i rivenditori: assortimenti pronti, disponibilità aggiornate e ordine minimo, da telefono o computer.</p><a class="lnk" href="https://wise.tecnomante.com" target="_blank" rel="noopener">Visita il catalogo →</a></div></article><a class="pc" href="#contatti" style="text-decoration:none;border-style:dashed;justify-content:center;align-items:flex-start;padding:32px;gap:12px"><div class="tag">Prossimo progetto</div><h3 style="font-size:28px">Il tuo progetto qui.</h3><p style="color:var(--ne)">Raccontaci cosa ti fa perdere tempo: ti rispondiamo con una proposta concreta.</p><span class="lnk">Parliamone →</span></a></div></div></section>
+<div class="pcb"><div class="tag">Marketplace, app iPhone e Android</div><h3>Svuotami</h3><p>Marketplace dell'usato: fotografi la cantina, un'intelligenza artificiale riconosce gli oggetti e propone i prezzi, chi compra paga nell'app. Sul sito, su App Store e su Google Play.</p><div class="lnks"><a class="lnk" href="#g/svuotami">Come è fatto →</a><a class="lnk" href="https://svuotami.com" target="_blank" rel="noopener">Visita il sito →</a></div></div></article><article class="pc"><a class="shot" href="https://stimaveloce.it" target="_blank" rel="noopener"><span class="url">stimaveloce.it</span><img src="sito-stimaveloce.jpg" alt="Schermata di StimaVeloce" loading="lazy"></a>
+<div class="pcb"><div class="tag">Sito e piattaforma</div><h3>StimaVeloce</h3><p>Stima del danno, perizia e gestione del sinistro tutto online, con area clienti per seguire la pratica.</p><div class="lnks"><a class="lnk" href="#g/stimaveloce">Come è fatto →</a><a class="lnk" href="https://stimaveloce.it" target="_blank" rel="noopener">Visita il sito →</a></div></div></article><article class="pc"><a class="shot" href="https://popstoph24.it" target="_blank" rel="noopener"><span class="url">popstoph24.it</span><img src="sito-popstop.jpg" alt="Schermata di Pop Stop h24" loading="lazy"></a>
+<div class="pcb"><div class="tag">Sito</div><h3>Pop Stop h24</h3><p>Sito del negozio con distributori automatici aperto 24 ore su 24 a Casavatore, con ordini sulle app di consegna.</p><div class="lnks"><a class="lnk" href="#g/popstop">Come è fatto →</a><a class="lnk" href="https://popstoph24.it" target="_blank" rel="noopener">Visita il sito →</a></div></div></article><article class="pc"><a class="shot" href="https://semistore.it" target="_blank" rel="noopener"><span class="url">semistore.it</span><img src="sito-semistore.jpg" alt="Schermata di Semi Store" loading="lazy"></a>
+<div class="pcb"><div class="tag">Sito ed e-commerce</div><h3>Semi Store</h3><p>Concessionario DEWALT per Lazio, Campania e Molise: catalogo, carrello, area clienti e richiesta di riparazione.</p><div class="lnks"><a class="lnk" href="#g/semi">Come è fatto →</a><a class="lnk" href="https://semistore.it" target="_blank" rel="noopener">Visita il sito →</a></div></div></article><article class="pc"><a class="shot" href="https://wise.tecnomante.com" target="_blank" rel="noopener"><span class="url">Catalogo rivenditori</span><img src="sito-wise.jpg" alt="Schermata di Wise Italia" loading="lazy"></a>
+<div class="pcb"><div class="tag">Catalogo e ordini online</div><h3>Wise Italia</h3><p>Catalogo digitale per i rivenditori: assortimenti pronti, disponibilità aggiornate e ordine minimo, da telefono o computer.</p><div class="lnks"><a class="lnk" href="#g/wise">Come è fatto →</a><a class="lnk" href="https://wise.tecnomante.com" target="_blank" rel="noopener">Visita il catalogo →</a></div></div></article><a class="pc" href="#contatti" style="text-decoration:none;border-style:dashed;justify-content:center;align-items:flex-start;padding:32px;gap:12px"><div class="tag">Prossimo progetto</div><h3 style="font-size:28px">Il tuo progetto qui.</h3><p style="color:var(--ne)">Raccontaci cosa ti fa perdere tempo: ti rispondiamo con una proposta concreta.</p><span class="lnk">Parliamone →</span></a></div></div></section>
 
 <section id="gioco" class="dots-bg"><div class="w">
  <div class="sec-h reveal" data-emblem="bug"><div class="k">Pausa caffè</div><h2>Caccia al bug: hai venti secondi.</h2><p>I bug spuntano nel codice e scappano in fretta. Schiacciali prima che spariscano: noi lo facciamo ogni giorno, prima che arrivino ai tuoi clienti.</p></div>
@@ -766,7 +815,7 @@ html.gxlock{overflow:hidden}
 <div class="st"><h3>Assistenza</h3><p>Formazione al team e assistenza inclusa nei primi mesi dopo la consegna.</p></div>
 </div></div></section>
 
-<section><div class="w"><div class="sec-h"><div class="k">Altri progetti</div><h2>Idee, prototipi e piattaforme.</h2></div><div class="ag"><a class="ac" href="https://claude.ai/artifact/7fFvYhzCJfRLNaffkTwbne" target="_blank" rel="noopener"><b>Studio RT</b><span>Piattaforma per seguire le gare d'appalto</span><em>Guarda il progetto →</em></a><a class="ac" href="https://claude.ai/artifact/31Fw7SjJjd82QUXVpWX1RF" target="_blank" rel="noopener"><b>NODE</b><span>Delivery senza commissioni per i ristoranti</span><em>Guarda il progetto →</em></a><a class="ac" href="https://claude.ai/artifact/CFJcB865EPcwHnnbHP2msA" target="_blank" rel="noopener"><b>Yes Gomme</b><span>Officina mobile a domicilio</span><em>Guarda il progetto →</em></a><a class="ac" href="https://claude.ai/artifact/FXbaBGXaqrEjRbd5nSerbA" target="_blank" rel="noopener"><b>Fantasilandia</b><span>Sito di un parco divertimenti (demo)</span><em>Guarda il progetto →</em></a></div></div></section>
+<section id="cantiere"><div class="w"><div class="sec-h"><div class="k">In costruzione</div><h2>Idee, prototipi e piattaforme.</h2><p>Progetti che stiamo costruendo adesso. Ognuno ha il suo libro: dentro trovi cosa fa e il prototipo da provare.</p></div><div class="ag"><a class="ac" href="#g/studiort"><div class="acl"><img src="logo-studiort.jpg" alt="Logo di Studio RT" width="480" height="480" loading="lazy"></div><div class="act"><b>Studio RT</b><span>Piattaforma per le gare d'appalto</span><em>Apri il libro →</em></div></a><a class="ac" href="#g/yesgomme"><div class="acl"><img src="logo-yesgomme.jpg" alt="Logo di Yes Gomme" width="480" height="480" loading="lazy"></div><div class="act"><b>Yes Gomme</b><span>Officina mobile a domicilio</span><em>Apri il libro →</em></div></a><a class="ac" href="#g/fantasilandia"><div class="acl"><img src="logo-fantasilandia.jpg" alt="Logo di Fantasilandia" width="480" height="480" loading="lazy"></div><div class="act"><b>Fantasilandia</b><span>E-commerce per un negozio di giocattoli</span><em>Apri il libro →</em></div></a><a class="ac" href="#g/node"><div class="acl"><img src="logo-node.jpg" alt="Logo di NODE" width="480" height="480" loading="lazy"></div><div class="act"><b>NODE</b><span>Delivery senza commissioni</span><em>Apri il libro →</em></div></a></div></div></section>
 
 <section id="contatti"><div class="w"><div class="cta"><div><h2>Hai un processo che ti fa perdere ore?</h2><p>Raccontacelo. Ci incontriamo, capiamo come lavori e ti prepariamo un preventivo su misura: ogni progetto ha il suo prezzo, nessun pacchetto standard.</p></div>
 <div class="cl"><a class="btn" href="mailto:info@tecnomante.com?subject=Nuovo%20progetto">Scrivi a info@tecnomante.com</a><button class="btn g" type="button" id="ctaformula">Guarda la tua formula</button><a class="btn g" href="https://www.youtube.com/@tecnomantedev" target="_blank" rel="noopener">Seguici su YouTube</a></div></div></div></section>
@@ -945,16 +994,16 @@ const GLY={
 };
 const ARC=[
   {n:'I',a:'Il Bagatto',p:'RAMA 2.0',t:'CRM commerciale e gestionale',img:'g-rama-oggi.jpg',m:'Ha tutti gli strumenti sul tavolo e sa quando usarli.',d:"Il CRM di un'agenzia di rappresentanza: ogni mattina mostra cosa fare, quali clienti recuperare e quali offerte scadono.",l:'#g/rama',lt:'Apri il libro'},
-  {n:'II',a:'La Papessa',p:'Studio RT',t:"Piattaforma per le gare d'appalto",gl:'libro',m:'Legge le carte che nessuno ha voglia di leggere.',d:"Una piattaforma per seguire le gare d'appalto.",l:'https://claude.ai/artifact/7fFvYhzCJfRLNaffkTwbne',lt:'Guarda il progetto'},
+  {n:'II',a:'La Papessa',p:'Studio RT',t:"Piattaforma per le gare d'appalto",img:'logo-studiort.jpg',lg:1,m:'Legge le carte che nessuno ha voglia di leggere.',d:"In costruzione. Trova i bandi adatti all'impresa, controlla i requisiti e tiene in ordine documenti e scadenze.",l:'#g/studiort',lt:'Apri il libro'},
   {n:'III',a:"L'Imperatrice",p:'Wise Italia',t:'Catalogo e ordini online',img:'sito-wise.jpg',m:'Abbondanza ben ordinata: ogni prodotto al suo posto.',d:'Catalogo digitale per i rivenditori: assortimenti pronti, disponibilità aggiornate e ordine minimo, da telefono o computer.',l:'#g/wise',lt:'Apri il libro'},
   {n:'IV',a:"L'Imperatore",p:'Semi Store',t:'Gestionale di assistenza e magazzino',img:'g-semi-home.jpg',m:"Mette ordine in officina: ogni utensile ha la sua strada.",d:"Il gestionale interno del centro assistenza DEWALT: dall'accettazione dell'utensile alla riconsegna, toccando grandi pulsanti.",l:'#g/semi',lt:'Apri il libro'},
-  {n:'VII',a:'Il Carro',p:'NODE',t:'Delivery per i ristoranti',gl:'carro',m:'Corre dritto alla meta, senza pagare pedaggi.',d:'Delivery senza commissioni per i ristoranti.',l:'https://claude.ai/artifact/31Fw7SjJjd82QUXVpWX1RF',lt:'Guarda il progetto'},
-  {n:'VIII',a:'La Giustizia',p:'StimaVeloce',t:'Sito e piattaforma',img:'sito-stimaveloce.jpg',m:'Pesa il danno con precisione, senza file allo sportello.',d:'Stima del danno, perizia e gestione del sinistro tutto online, con area clienti per seguire la pratica.',l:'https://stimaveloce.it',lt:'Visita il sito'},
+  {n:'VII',a:'Il Carro',p:'NODE',t:'Delivery senza commissioni',img:'logo-node.jpg',lg:1,m:'Corre dritto alla meta, senza pagare pedaggi.',d:'In costruzione. Il ristorante non paga commissioni, il cliente paga la strada, il rider sa quanto guadagna prima di partire.',l:'#g/node',lt:'Apri il libro'},
+  {n:'VIII',a:'La Giustizia',p:'StimaVeloce',t:'Sito e piattaforma',img:'sito-stimaveloce.jpg',m:'Pesa il danno con precisione, senza file allo sportello.',d:'Stima del danno, perizia e gestione del sinistro tutto online, con area clienti per seguire la pratica.',l:'#g/stimaveloce',lt:'Apri il libro'},
   {n:'IX',a:"L'Eremita",p:'Pop Stop h24',t:'Sito e pagina ordini',img:'sito-popstop.jpg',m:'Tiene la lanterna accesa quando gli altri hanno chiuso.',d:'Il negozio con distributori automatici aperto 24 ore su 24 a Casavatore, con ordini sulle app di consegna.',l:'#g/popstop',lt:'Apri il libro'},
-  {n:'X',a:'La Ruota',p:'Yes Gomme',t:'Officina mobile',gl:'ruota',m:'Gira, e stavolta viene lei da te.',d:'Officina mobile a domicilio.',l:'https://claude.ai/artifact/CFJcB865EPcwHnnbHP2msA',lt:'Guarda il progetto'},
+  {n:'X',a:'La Ruota',p:'Yes Gomme',t:'Officina mobile a domicilio',img:'logo-yesgomme.jpg',lg:1,m:'Gira, e stavolta viene lei da te.',d:"In costruzione. Il gommista viene da te: prenoti dal telefono, segui l'intervento, e i gommisti partner ricevono i lavori nella loro area.",l:'#g/yesgomme',lt:'Apri il libro'},
   {n:'XVII',a:'La Stella',p:'Millyou',t:'Piattaforma di contest',img:'millyou-pc.jpg',m:'Tutti vogliono brillare: qui si sale un voto alla volta.',d:'Contest a premi con sponsor: ci si iscrive, si raccolgono voti con link o QR e si scala la classifica.',l:'#g/millyou',lt:'Apri il libro'},
-  {n:'XIX',a:'Il Sole',p:'Fantasilandia',t:'Sito di un parco divertimenti (demo)',gl:'sole',m:'Giornata di sole, giostre e zucchero filato.',d:'Il sito di un parco divertimenti, realizzato come demo.',l:'https://claude.ai/artifact/FXbaBGXaqrEjRbd5nSerbA',lt:'Guarda il progetto'},
-  {n:'XX',a:'Il Giudizio',p:'Svuotami',t:"Marketplace dell'usato",img:'sito-svuotami.jpg',m:'Quello che dormiva in cantina torna alla luce.',d:"Marketplace dell'usato: fotografi cantina o garage, gli acquirenti scelgono cosa comprare. Pagamenti online, ritiro o consegna.",l:'https://svuotami.com',lt:'Visita il sito'}
+  {n:'XIX',a:'Il Sole',p:'Fantasilandia',t:'E-commerce per un negozio di giocattoli',img:'logo-fantasilandia.jpg',lg:1,m:'Fa splendere lo scaffale dei giocattoli anche online.',d:'In costruzione. Il negozio di giocattoli online: catalogo e carrello, pacchetti, idee regalo in tre tocchi e una raccolta punti che vale anche in negozio.',l:'#g/fantasilandia',lt:'Apri il libro'},
+  {n:'XX',a:'Il Giudizio',p:'Svuotami',t:'Marketplace con app per iPhone e Android',img:'sito-svuotami.jpg',m:'Quello che dormiva in cantina torna alla luce.',d:"Marketplace dell'usato: fotografi la cantina, un'intelligenza artificiale riconosce gli oggetti, chi compra paga nell'app. Sul sito, su App Store e su Google Play.",l:'#g/svuotami',lt:'Apri il libro'}
 ];
 let drawCard=()=>{};
 (function(){
@@ -967,7 +1016,7 @@ let drawCard=()=>{};
     const b=el('span','b');b.innerHTML=HAT;
     const f=el('span','f');f.appendChild(el('span','rn',a.n));
     const art=el('span','art');
-    if(a.img){const im=new Image();im.alt='';im.decoding='async';im.src=IMG+a.img;art.appendChild(im)}else art.innerHTML=GLY[a.gl]||'';
+    if(a.img){const im=new Image();im.alt='';im.decoding='async';im.src=IMG+a.img;art.appendChild(im);if(a.lg)art.classList.add('lg')}else art.innerHTML=GLY[a.gl]||'';
     f.appendChild(art);f.appendChild(el('span','an',a.a));
     c.appendChild(b);c.appendChild(f);c._a=a;
     c.addEventListener('click',()=>{if(!c.classList.contains('inslot'))draw(c)});
@@ -1681,6 +1730,333 @@ const GRIM=[
  ]}
 ];
 
+/* ---------- grimorio, seconda parte: app, siti e progetti in costruzione ---------- */
+PROB.push(
+ ["online","Voglio vendere o prendere prenotazioni online"],
+ ["app","Mi serve un'app su App Store e Google Play"],
+ ["scadenze","Documenti e scadenze mi sfuggono"]
+);
+/* i quattro servizi: ogni scheda della pagina apre lo scaffale dei lavori di quel tipo */
+const KINDS=[
+ {id:"crm",tag:"crm",n:"CRM e gestionali",d:"Clienti, preventivi, ordini, magazzino e scadenze in un unico posto, al posto di Excel ed email sparse.",
+  sub:"Quelli che abbiamo costruito",you:"Raccontaci come lavori oggi: quali fogli, quali email, quali telefonate. Il gestionale si disegna su quello."},
+ {id:"app",tag:"app",n:"App complesse",d:"Marketplace, piattaforme con area clienti, pagamenti online e pannelli di gestione. Anche su App Store e Google Play.",
+  sub:"Quelle che abbiamo costruito",fxt:"Da dove cominciare",fx:["svuotami/app/tre","svuotami/app/iphone","svuotami/app/android","svuotami/pagamenti/codice"],
+  you:"Un'app nasce bene quando è chiaro chi paga, chi consegna e chi controlla. Raccontaci l'idea: ti diciamo da quale pezzo partire."},
+ {id:"web",tag:"web",n:"Siti e cataloghi",d:"Siti veloci e curati, cataloghi per rivenditori e ordini online collegati ai tuoi dati.",
+  sub:"Quelli che abbiamo costruito",
+  sites:[["svuotami.com","https://svuotami.com"],["stimaveloce.it","https://stimaveloce.it"],["semistore.it","https://semistore.it"],["popstoph24.it","https://popstoph24.it"],["wise.tecnomante.com","https://wise.tecnomante.com"]],
+  you:"Un sito lavora quando è collegato ai tuoi dati veri: prezzi, disponibilità, ordini. Raccontaci da dove arrivano oggi."},
+ {id:"care",tag:"care",n:"Assistenza",d:"Formazione, manutenzione e nuove funzioni quando l'azienda cresce. Non sparisci dai nostri radar.",
+  pts:[["Formazione","Alla consegna il team viene formato sullo strumento."],["Assistenza inclusa","Nei primi mesi dopo la consegna l'assistenza è compresa."],["Nuove funzioni","Quando l'azienda cresce si aggiungono funzioni allo strumento che c'è già."]],
+  fxt:"Pensati per restare semplici dopo la consegna",fx:["semi/facile/tasti","wise/excel/carica","popstop/automatici/mattino","rama/registro/prima-dopo"],
+  you:"Uno strumento su misura si giudica un anno dopo la consegna. Chiedici come seguiamo i lavori già consegnati."}
+];
+(function(){
+ const by=id=>GRIM.find(s=>s.id===id);
+ const K={rama:["crm"],semi:["crm"],wise:["web"],millyou:["app"],popstop:["crm","web"]};
+ Object.keys(K).forEach(id=>{const s=by(id);if(s)s.kinds=K[id]});
+ ["semi","millyou"].forEach(id=>{const s=by(id);if(s)s.phn="I dati inseriti sono di prova."});
+ const mi=by("millyou");
+ if(mi)mi.m.push({id:"app",n:"App per iPhone e Android",d:"Il progetto dell'app è pronto; la pubblicazione sugli store non è ancora avvenuta.",
+  you:"Un'app sugli store può partire dal sito che hai già, aggiungendo solo ciò che il telefono sa fare in più.",
+  shots:[],
+  f:[
+  {id:"notifiche",n:"Notifiche native",d:"Gli avvisi arrivano come notifiche del telefono, su iPhone e su Android.",p:["app"]},
+  {id:"qr",n:"Il QR si inquadra dall'app",d:"La fotocamera legge il QR di un partecipante e apre subito il suo voto."},
+  {id:"sempre",n:"Sempre aggiornata",d:"L'app mostra la piattaforma online: ogni novità arriva senza ripubblicare l'app sugli store.",p:["app"]},
+  {id:"regole",n:"Le regole degli store",d:"Dentro l'app si vota con i voti gratuiti e gli acquisti restano sul sito: una scelta fatta per rispettare le regole di Apple e Google sugli acquisti."}
+  ]});
+
+ const svuotami={id:"svuotami",n:"Svuotami",k:"Marketplace con app per iPhone e Android",who:"Mercatino dell'usato da cantine, box e soffitte",st:"Online: sito, App Store e Google Play",big:1,cover:"sito-svuotami.jpg",url:"https://svuotami.com",links:[["App Store","https://apps.apple.com/it/app/svuotami-vendi-lusato/id6840317967"],["Google Play","https://play.google.com/store/apps/details?id=com.svuotami.app"]],kinds:["app"],
+ intro:"Un mercatino dell'usato costruito da zero: chi svuota fotografa la cantina, un'intelligenza artificiale riconosce gli oggetti e propone i prezzi, chi compra paga nell'app e ritira o si fa portare tutto a casa. La stessa piattaforma vive sul sito, nell'app per iPhone e in quella per Android.",
+ note:"Schermate vere del sito e degli store. I nomi dei venditori sono oscurati.",
+ tags:["Annunci da una foto","Pagamenti protetti","App Store e Google Play","Consegna calcolata sulla strada"],
+ flow:{t:"Il filo di una vendita",to:"pagamenti/codice",s:["Foto","Oggetti riconosciuti","Annuncio","Ordine pagato","Ritiro o consegna","Codice","Incasso"]},
+ m:[
+ {id:"pubblica",n:"Vendere con una foto",d:"Dalla foto della cantina all'annuncio pronto, con oggetti, prezzi e misure già compilati.",
+  you:"Ovunque oggi si compila una scheda a mano (un prodotto, un sopralluogo, un reso) una foto può fare la prima stesura al posto tuo.",
+  shots:[["g-svu-ph-foto.jpg","Fotografa la cantina",1],["g-svu-ph-annuncio.jpg","L'annuncio compilato",1]],
+  f:[
+  {id:"foto",n:"Foto e video dal telefono",d:"Fino a nove foto e due video per cantina, scattati sul momento o scelti dalla galleria, con il tasto per raddrizzare una foto storta.",p:["facile"],s:[0]},
+  {id:"riconosce",n:"Gli oggetti riconosciuti dalla foto",d:"Un'intelligenza artificiale guarda le foto e separa gli oggetti uno per uno: nell'esempio della schermata, da una sola cantina ne escono sedici.",w:"Chi vende non scrive nulla: controlla e corregge.",p:["dasolo","facile"],s:[1]},
+  {id:"prezzi",n:"Nome esatto e prezzo proposto",d:"Per ogni oggetto il sistema cerca sul web il nome preciso e una fascia di prezzo indicativa: si accetta con un tocco o si cambia. Lo stato si sceglie tra nuovo, come nuovo, buono, usato, da sistemare.",p:["dasolo"],s:[1]},
+  {id:"lotto",n:"Pezzo per pezzo o tutto il lotto",d:"Ogni cantina ha i prezzi dei singoli oggetti e un prezzo per chi porta via tutto, più basso della somma.",s:[1]},
+  {id:"pallini",n:"I pallini sulla foto",d:"Ogni oggetto è un pallino numerato sulla foto: chi vende ne aggiunge uno toccando la foto e lo sposta tenendolo premuto.",s:[1]},
+  {id:"misure",n:"Misure e peso stimati",d:"Dalla foto vengono stimati anche misure, peso e classe di ingombro di ogni oggetto; il venditore le conferma. Servono a calcolare la consegna.",p:["dasolo"],s:[1]}
+  ]},
+ {id:"compra",n:"Comprare",d:"Esplorare le cantine, toccare la foto, scegliere un oggetto o tutto il lotto.",
+  you:"Un catalogo che si sfoglia dalla foto, senza elenchi: vale per un magazzino, uno showroom, un banco di ricambi.",
+  shots:[["g-svu-cantina.jpg","Una cantina in vendita"],["g-svu-lotto.jpg","Lotto e oggetti"],["g-svu-ph-home.jpg","Esplora, da telefono",1],["g-svu-ph-avvisi.jpg","Avvisami",1]],
+  f:[
+  {id:"esplora",n:"Esplora per zona e categoria",d:"Le cantine si sfogliano per città, per categoria, tra i nuovi arrivi o partendo da quelle più vicine.",p:["online"],s:[2]},
+  {id:"tocca",n:"La foto che si tocca",d:"Sulla foto della cantina ogni pallino è un oggetto: lo tocchi e vedi nome, stato e prezzo.",w:"Si compra guardando, senza leggere elenchi.",s:[0,27,33]},
+  {id:"oggetti",n:"Oggetti e lotto intero",d:"Sotto la foto c'è l'elenco degli oggetti con il prezzo di ciascuno e, in evidenza, il prezzo per prendere tutto.",s:[1,60,40]},
+  {id:"offerta",n:"Fai un'offerta",d:"Su un oggetto o sull'intero lotto si può proporre un prezzo al venditore, che risponde dall'app.",p:["offerte"],s:[1,85,32]},
+  {id:"chat",n:"Chat con il venditore",d:"Domande, accordi e orario del ritiro passano dalla chat dell'app: le trattative restano lì dentro.",s:[0,75,48]},
+  {id:"avvisi",n:"Preferiti e avvisi",d:"Si salvano oggetti e cantine e si chiede un avviso: quando arriva qualcosa che corrisponde alla ricerca parte un'email, al massimo una al giorno, e una notifica per chi ha l'app.",p:["dasolo"],s:[3]}
+  ]},
+ {id:"pagamenti",n:"Pagamenti e protezione",d:"Il denaro resta fermo finché l'oggetto non è in mano a chi compra.",
+  you:"Acconti, caparre, saldo alla consegna: ogni incasso che dipende da un passaggio di mano può avere il suo codice di sblocco.",
+  shots:[["g-svu-lotto.jpg","Pagare un lotto"]],
+  f:[
+  {id:"paga",n:"Pagamento dentro l'app",d:"Carta, Apple Pay, Google Pay, Satispay o a rate: si paga nell'app, mai in contanti al venditore.",p:["online"],s:[0,58,26]},
+  {id:"riservati",n:"Oggetti riservati durante il pagamento",d:"Mentre qualcuno sta pagando, gli oggetti nel suo carrello restano riservati: nessuno può comprarli due volte.",p:["magazzino"],s:[-1]},
+  {id:"codice",n:"Il codice di ritiro",d:"Chi compra riceve un codice e lo mostra solo dopo aver controllato gli oggetti. Il venditore lo inserisce e in quel momento l'incasso si sblocca.",w:"È il passaggio che rende sicuro lo scambio tra due sconosciuti.",s:[-1]},
+  {id:"incasso",n:"Incassi ai venditori",d:"Ogni venditore collega il proprio conto una volta sola. La piattaforma trattiene la sua commissione e gira il resto con bonifici periodici.",p:["conti","dasolo"],s:[-1]},
+  {id:"protezione",n:"Protezione acquisti e rimborsi",d:"Se l'oggetto non corrisponde all'annuncio, o il venditore non si presenta, il rimborso parte dal pannello di gestione e torna sullo stesso metodo di pagamento.",s:[-1]}
+  ]},
+ {id:"consegna",n:"Ritiro e Spedizione Svuotami",d:"Ritiro di persona, oppure una consegna fatta di persona con il prezzo calcolato sulla strada vera.",
+  you:"Chi consegna con mezzi propri può mostrare il costo giusto prima dell'ordine, calcolato su distanza, ingombro e piani.",
+  shots:[],
+  f:[
+  {id:"ritiro",n:"Ritiro di persona",d:"Dopo il pagamento compaiono indirizzo e orari del venditore; giorno e ora si concordano in chat."},
+  {id:"persona",n:"Una consegna senza pacchi",d:"Niente corrieri: un addetto ritira l'oggetto dal venditore, controlla che corrisponda all'annuncio e lo porta a casa di chi ha comprato. Se non corrisponde non lo ritira, e l'acquirente viene rimborsato."},
+  {id:"strada",n:"Il prezzo calcolato sulla strada",d:"Il costo si calcola a ogni acquisto sul percorso reale del furgone (dalla sede al venditore, dal venditore a casa di chi compra, e ritorno) e compare prima di pagare con il dettaglio delle voci: carburante, pedaggi, usura del mezzo, tempo di guida e di carico.",p:["giri"]},
+  {id:"ingombro",n:"Ingombro, mezzo e piani",d:"Da misure e peso ogni oggetto ha una classe di ingombro, da XS a XL. Sommando gli oggetti dello stesso giro il sistema sceglie tra auto, furgone piccolo e furgone grande, aggiunge una seconda persona per i pezzi pesanti e il tempo per i piani senza ascensore.",p:["giri","dasolo"]}
+  ]},
+ {id:"venditori",n:"Venditori e professionisti",d:"La vetrina di ogni venditore e gli strumenti per chi compra e vende di mestiere.",
+  you:"Clienti occasionali e clienti professionali possono avere due percorsi diversi nella stessa piattaforma.",
+  shots:[["g-svu-ph-pro.jpg","Svuotami Pro",1]],
+  f:[
+  {id:"vetrina",n:"La vetrina del venditore",d:"Ogni venditore ha una pagina con tutti i suoi annunci, da condividere su WhatsApp, Facebook e Instagram.",p:["canali"],s:[-1]},
+  {id:"pro",n:"Abbonamento Pro",d:"Per rigattieri, mercatini e ditte di sgombero: vedono le nuove cantine prima degli altri, hanno un badge da compratore professionale e la protezione acquisti inclusa. L'abbonamento si attiva e si disdice da soli.",p:["rivenditori"],s:[0]},
+  {id:"asta",n:"Vendita all'asta",d:"Chi è Pro può mettere all'asta un oggetto o un lotto da uno a sette giorni, con prezzo di riserva e tasto «Compralo subito».",s:[0]},
+  {id:"evidenza",n:"Annunci in evidenza",d:"Pubblicare è gratis; chi vuole più visibilità compra giorni in evidenza, sempre indicati come contenuti a pagamento.",s:[-1]}
+  ]},
+ {id:"app",n:"Le app: iPhone e Android",d:"La stessa piattaforma pubblicata su App Store e Google Play, con ciò che un sito da solo non può fare.",
+  you:"Se hai già un sito o un gestionale che funziona, l'app può nascere da lì, senza rifare tutto due volte.",
+  shots:[["g-svu-appstore.jpg","Svuotami su App Store"],["g-svu-play.jpg","Svuotami su Google Play"],["g-svu-ph-app.jpg","La pagina che porta agli store",1]],
+  f:[
+  {id:"tre",n:"Una piattaforma, tre porte",d:"Sito, app per iPhone e app per Android mostrano la stessa piattaforma: una funzione nuova arriva nello stesso momento a tutti, senza rifare tre volte lo stesso lavoro.",w:"È la scelta che tiene bassi i costi di ogni modifica futura.",p:["app"]},
+  {id:"iphone",n:"L'app per iPhone",d:"Pubblicata su App Store. Usa le parti native del telefono: fotocamera e galleria per le foto della cantina, condivisione, notifiche e «Accedi con Apple».",p:["app"],s:[0,32,10]},
+  {id:"android",n:"L'app per Android",d:"Pubblicata su Google Play. Si apre a tutto schermo come un'app nativa, riceve le notifiche e ha le scorciatoie sull'icona: Nuovi arrivi, Pubblica una cantina, Messaggi.",p:["app"],s:[1,28,10]},
+  {id:"link",n:"I link aprono l'app",d:"Un annuncio condiviso su WhatsApp si apre direttamente nell'app, se è installata, sia su iPhone sia su Android; altrimenti nel sito."},
+  {id:"notifiche",n:"Notifiche sul telefono",d:"Un messaggio dal venditore, un oggetto venduto, una nuova cantina in zona: l'avviso arriva sul telefono, e ognuno sceglie dal profilo quali ricevere.",p:["dasolo"]},
+  {id:"compila",n:"Compilazione automatica",d:"A ogni nuova versione le due app si compilano in automatico in cloud. Quella per iPhone viene compilata su un Mac remoto e inviata ad Apple per la prova: non serve avere un Mac sulla scrivania.",p:["dasolo"]},
+  {id:"store",n:"Le schede sugli store e la revisione",d:"Testi, schermate, classificazione per età, dichiarazioni sulla privacy e sull'uso dei dati: ogni store ha le sue regole e una revisione da superare. Svuotami è stata approvata da Apple e da Google.",w:"È la parte che non si vede e che fa perdere più tempo a chi non l'ha mai fatta.",p:["app"],s:[0,49,40]},
+  {id:"qr",n:"Un solo QR per due store",d:"Una pagina con un QR: inquadrato da iPhone apre l'App Store, da Android apre Google Play. In più il sito si può installare dal browser, senza passare dagli store.",s:[2]}
+  ]},
+ {id:"trovare",n:"Farsi trovare",d:"Le pagine che portano visitatori dai motori di ricerca, generate dagli annunci veri.",
+  you:"Ogni zona servita e ogni categoria di prodotto può avere la sua pagina, sempre aggiornata dai dati che hai già.",
+  shots:[["g-svu-citta.jpg","La pagina di una città"]],
+  f:[
+  {id:"citta",n:"Una pagina per ogni città",d:"Più di venti città, da Napoli a Salerno, hanno una pagina con le cantine in vendita in zona, che si aggiorna da sola.",p:["dasolo"],s:[0,18,18]},
+  {id:"categorie",n:"Pagine per categoria e raccolte",d:"Mobili, vintage, elettronica, giocattoli e una trentina di altre categorie, più raccolte a tema come i regali sotto una certa cifra.",s:[-1]},
+  {id:"guide",n:"Guide",d:"Una decina di guide pratiche, da come fotografare gli oggetti a come funzionano le tasse sull'usato: rispondono alle domande di chi cerca e portano all'app.",s:[-1]},
+  {id:"nastro",n:"Il nastro delle novità",d:"In cima a ogni pagina scorrono gli annunci appena pubblicati e le nuove vetrine.",s:[-1]}
+  ]},
+ {id:"gestione",n:"Dietro le quinte",d:"Ciò che dal sito non si vede: accessi, regole, controlli e il pannello di chi gestisce.",
+  you:"Una piattaforma aperta al pubblico ha bisogno di regole scritte, di controlli automatici e di un pannello per intervenire.",
+  shots:[["g-svu-ph-accedi.jpg","Accesso senza password",1]],
+  f:[
+  {id:"accessi",n:"Entrare senza password",d:"Si entra con un tocco usando un account che si ha già, con l'impronta o il volto, oppure con un codice ricevuto via email. Su iPhone c'è anche «Accedi con Apple».",p:["facile"],s:[0]},
+  {id:"pannello",n:"Il pannello del gestore",d:"Ordini, consegne e rimborsi si seguono da un pannello riservato: una consegna si segna come fatta, un rimborso parte con un tasto.",s:[-1]},
+  {id:"regole",n:"Le pagine delle regole",d:"Termini, protezione acquisti, oggetti vietati, segnalazioni, recesso con il suo tasto dedicato: i testi che una piattaforma di vendita deve avere, scritti e collegati nei punti giusti.",s:[-1]},
+  {id:"problema",n:"Segnala un problema",d:"Su ogni pagina c'è un tasto per segnalare un errore senza uscire dall'app.",s:[0]},
+  {id:"prove",n:"Calcoli messi alla prova",d:"Commissioni, protezione e costi di consegna sono coperti da prove automatiche, da rilanciare a ogni modifica.",p:["conti"],s:[-1]}
+  ]}
+ ]};
+
+ const stima={id:"stimaveloce",n:"StimaVeloce",k:"Sito e piattaforma per i sinistri",who:"Stime, perizie e gestione dei sinistri, online in tutta Italia",st:"Online",big:1,cover:"sito-stimaveloce.jpg",url:"https://stimaveloce.it",kinds:["web","app"],
+ intro:"Un servizio che si svolge tutto online: chi ha avuto un sinistro racconta il caso a tocchi, carica foto e documenti e segue la pratica dalla sua area. Intorno ci sono gli strumenti che di solito usano solo i periti, aperti anche ai clienti.",
+ note:"Schermate vere del sito.",
+ tags:["Percorso guidato","Area clienti","Calcolatori e simulatore"],
+ m:[
+ {id:"percorso",n:"Dal racconto alla pratica",d:"Poche domande a tocchi, poi foto e documenti: la pratica si apre senza andare in studio.",
+  you:"Un preventivo, una richiesta di assistenza, un'iscrizione: ogni modulo lungo può diventare una serie di tocchi.",
+  shots:[["g-stv-stima.jpg","Il percorso guidato"],["g-stv-ph-home.jpg","Da telefono",1]],
+  f:[
+  {id:"tocchi",n:"Percorso guidato a tocchi",d:"Si sceglie il tipo di danno (auto, moto, casa, attività, lesioni) e il percorso fa solo le domande che servono a quel caso. Bastano pochi minuti, anche dal telefono.",p:["online","facile"],s:[0,50,62]},
+  {id:"servizi",n:"Tre servizi con il prezzo in chiaro",d:"Stima del danno, perizia firmata, gestione completa del sinistro: ognuno ha la sua pagina e il suo prezzo pubblicato."},
+  {id:"documenti",n:"Foto e documenti",d:"Foto del danno, polizza, preventivi, lettere della compagnia si caricano dalla propria area; se manca qualcosa arriva una segnalazione."},
+  {id:"telefono",n:"Fatto per il telefono",d:"Da telefono il sito si comporta come un'app, con i tasti principali sempre in basso.",p:["facile"],s:[1]}
+  ]},
+ {id:"area",n:"Area clienti",d:"Ogni pratica ha un codice, uno stato e un posto dove ritrovare tutto.",
+  you:"Il cliente che vede da solo a che punto è il suo lavoro telefona meno e si fida di più.",
+  shots:[],
+  f:[
+  {id:"stati",n:"Codice e stati della pratica",d:"Ogni pratica ha un codice univoco e uno stato che avanza: richiesta ricevuta, in attesa di documentazione, documentazione completa, e così via fino alla relazione.",p:["riparazioni"]},
+  {id:"fascicolo",n:"Fascicolo online",d:"Foto, documenti e perizia restano nell'area personale, da scaricare quando servono."},
+  {id:"chat",n:"Chat con lo studio",d:"Messaggi e aggiornamenti arrivano nell'area del cliente, legati alla sua pratica."},
+  {id:"radar",n:"Radar delle scadenze",d:"Prescrizione e termini della pratica sempre sotto controllo.",p:["scadenze"]},
+  {id:"dati",n:"Ognuno vede solo la sua pratica",d:"Ogni cliente accede soltanto ai propri dati; quelli sanitari si trattano solo con un consenso esplicito."}
+  ]},
+ {id:"strumenti",n:"Strumenti e calcolatori",d:"Gli strumenti dei periti, inclusi nella pratica del cliente.",
+  you:"Un calcolo che oggi fai su un foglio può diventare uno strumento sul sito, per i clienti o solo per il tuo ufficio.",
+  shots:[["g-stv-strumenti.jpg","Gli strumenti"],["g-stv-tempo.jpg","Sei ancora in tempo?"]],
+  f:[
+  {id:"simulatore",n:"Simulatore di dinamica",d:"Si sceglie la situazione (tamponamento, incrocio, rotatoria), si disegnano i percorsi dei veicoli su una mappa in scala reale e si preme play: esce un'animazione dell'incidente con il racconto scritto della dinamica, da copiare, salvare o stampare.",s:[0,36,41]},
+  {id:"calcolatori",n:"Calcolatori tecnici",d:"Franchigia e scoperto, sottoassicurazione, vetustà, danno biologico orientativo, danni al fabbricato, preventivo dei lavori.",p:["conti"],s:[0,50,73]},
+  {id:"tempo",n:"Sei ancora in tempo?",d:"Si inseriscono la data del fatto e il tipo di danno: lo strumento indica le scadenze per chiedere il risarcimento. Gratis e senza registrazione.",p:["scadenze"],s:[1,36,63]},
+  {id:"offerta",n:"Controllo dell'offerta",d:"Chi ha ricevuto un'offerta dalla compagnia inserisce importo e tipo di danno e vede i punti da verificare prima di firmare."},
+  {id:"kit",n:"Kit Sinistro gratuito",d:"Check-list dei documenti e guida al modulo di constatazione amichevole per le prime 48 ore, senza registrazione: un regalo utile che fa conoscere il servizio."}
+  ]},
+ {id:"rete",n:"Periti e partner",d:"Due ingressi riservati a chi lavora con lo studio.",
+  you:"Collaboratori esterni, agenti, installatori: ognuno entra nella sua area e vede solo i suoi incarichi.",
+  shots:[],
+  f:[
+  {id:"periti",n:"Scrivania del perito",d:"I periti collaboratori si candidano dal sito; dopo la verifica entrano nella loro scrivania e trovano gli incarichi assegnati."},
+  {id:"partner",n:"Link e QR per i partner",d:"Carrozzerie, amministratori di condominio, soccorso stradale: ogni partner riceve un link e un QR dedicati da dare ai propri clienti, più i materiali pronti.",p:["canali"]}
+  ]},
+ {id:"trovare",n:"Farsi trovare e fidarsi",d:"Le pagine che portano visitatori e quelle che li convincono.",
+  you:"Chi cerca un servizio prima fa una domanda a un motore di ricerca: conviene che la risposta sia tua.",
+  shots:[],
+  f:[
+  {id:"guide",n:"Guide e pagine servizio",d:"Una pagina per ogni tipo di danno e guide su franchigia, scoperto, perizia di parte: rispondono alle ricerche più comuni e portano al percorso guidato."},
+  {id:"recensioni",n:"Solo recensioni vere",d:"Le recensioni si raccolgono a pratica conclusa, da clienti reali."}
+  ]}
+ ]};
+
+ const studiort={id:"studiort",n:"Studio RT",k:"Piattaforma per le gare d'appalto",who:"Studio di consulenza per le gare d'appalto",st:"In costruzione",wip:1,logo:"logo-studiort.jpg",cover:"g-srt-home.jpg",demo:"https://claude.ai/artifact/7fFvYhzCJfRLNaffkTwbne",kinds:["crm"],
+ intro:"Una piattaforma che accompagna un'impresa dalla ricerca del bando alla presentazione dell'offerta: trova le gare adatte, controlla i requisiti, tiene in ordine documenti e scadenze.",
+ note:"Prototipo navigabile: bandi, documenti e date sono di esempio.",
+ tags:["Radar bandi","Fascicolo con scadenze","Simulatore di punteggio"],
+ m:[
+ {id:"radar",n:"Radar bandi",d:"I bandi in ordine di compatibilità con l'impresa.",
+  you:"Bandi, annunci, richieste di preventivo: quando gli avvisi sono troppi, un punteggio dice da quali partire.",
+  shots:[["g-srt-radar.jpg","Radar bandi"]],
+  f:[
+  {id:"compatibilita",n:"Punteggio di compatibilità",d:"Ogni bando ha un punteggio da 0 a 100 calcolato su qualificazione, categoria, zona e importo: in cima ci sono le gare a cui conviene guardare.",p:["chi"],s:[0,8.5,40.1]},
+  {id:"requisiti",n:"Partecipo o no?",d:"Aprendo un bando compare la verifica requisito per requisito, con un consiglio chiaro e ciò che manca.",s:[0,75.7,55.9]},
+  {id:"filtri",n:"Filtri e ordinamenti",d:"Per regione, lavori o servizi; in ordine di compatibilità, scadenza o importo.",s:[0,60.9,29.3]},
+  {id:"profilo",n:"Profilo impresa",d:"Qualificazioni, categorie, zone e fatturato si inseriscono una volta sola: il radar li usa per ogni confronto.",p:["dasolo"],s:[0,90.1,22]}
+  ]},
+ {id:"pipeline",n:"Pipeline delle gare",d:"Le gare che si stanno seguendo, fase per fase.",
+  you:"Trattative, commesse, candidature: tutto ciò che attraversa delle fasi sta bene su una bacheca.",
+  shots:[["g-srt-pipeline.jpg","Pipeline"]],
+  f:[
+  {id:"fasi",n:"Quattro fasi",d:"Da valutare, in preparazione, offerta inviata, aggiudicata: ogni gara si sposta avanti o indietro con un tasto.",p:["offerte"],s:[0,38.6,29.3]},
+  {id:"dal-radar",n:"Dal radar alla pipeline",d:"Un tasto sulla scheda del bando lo mette tra le gare da valutare, con importo e scadenza.",s:[0,89.2,22]}
+  ]},
+ {id:"fascicolo",n:"Fascicolo impresa",d:"Documenti e scadenze: l'avviso arriva prima che un documento scaduto blocchi una gara.",
+  you:"Certificati, polizze, revisioni, patentini: ogni documento con una data può avvisare da solo.",
+  shots:[["g-srt-fascicolo.jpg","Fascicolo impresa"]],
+  f:[
+  {id:"scadenze",n:"Scadenze a colpo d'occhio",d:"Regolarità contributiva, attestazioni, visura, polizze, certificazioni: per ognuno si vede se è valido, in scadenza o scaduto, e da quanti giorni.",p:["scadenze"],s:[0,64.5,51.1]},
+  {id:"azione",n:"Cosa fare, documento per documento",d:"Accanto a ogni scadenza c'è la mossa da fare: nessuna, avviare il rinnovo, richiederlo subito.",p:["scadenze","chi"],s:[0,84.7,51.1]}
+  ]},
+ {id:"offerta",n:"Offerta",d:"Il simulatore del punteggio e la traccia della relazione tecnica.",
+  you:"Un preventivo complesso si prepara meglio se i conti e la scaletta sono già impostati.",
+  shots:[["g-srt-offerta.jpg","Simulatore e traccia"]],
+  f:[
+  {id:"simulatore",n:"Simulatore del punteggio economico",d:"Inserisci il tuo ribasso e quello più alto atteso dai concorrenti: vedi il punteggio economico, il totale stimato e quanto vale ogni punto di ribasso in più.",p:["conti"],s:[0,72.9,24.6]},
+  {id:"traccia",n:"Traccia della relazione tecnica",d:"Si incollano i criteri del disciplinare, uno per riga: esce una traccia già divisa per criterio, da copiare e completare.",p:["dasolo"],s:[0,12.4,68.1]}
+  ]}
+ ]};
+
+ const yes={id:"yesgomme",n:"Yes Gomme",k:"Officina mobile a domicilio",who:"Gommista e meccanica leggera a domicilio, Napoli e provincia",st:"In costruzione",wip:1,logo:"logo-yesgomme.jpg",cover:"g-yes-prenota.jpg",demo:"https://claude.ai/artifact/CFJcB865EPcwHnnbHP2msA",kinds:["app"],
+ intro:"Il gommista che viene da te: il cliente prenota dal telefono e segue l'intervento, i gommisti partner ricevono i lavori nella loro area, e un pannello tiene i conti di tutti.",
+ note:"Prototipo navigabile: prezzi, nomi e prenotazioni sono di esempio.",
+ tags:["Prenotazione in quattro passi","Area per i gommisti partner","Pannello con i conti"],
+ m:[
+ {id:"prenota",n:"Prenotazione",d:"Quattro passi dal servizio alla conferma, pensati per il telefono.",
+  you:"Qualsiasi servizio a domicilio (assistenza, pulizie, consegne) si prenota così: cosa, per quale mezzo o casa, dove e quando.",
+  shots:[["g-yes-prenota.jpg","Scegli il servizio",1],["g-yes-veicolo.jpg","Il veicolo",1],["g-yes-conferma.jpg","Prenotazione ricevuta",1]],
+  f:[
+  {id:"servizi",n:"Servizi con il prezzo prima",d:"Gomme nuove con montaggio, cambio stagionale, foratura, equilibratura, tagliando, freni, batteria: il prezzo si vede prima di prenotare.",p:["online"],s:[0]},
+  {id:"veicolo",n:"Targa e misura della gomma",d:"Si indicano targa, modello e misura (con l'aiuto su dove leggerla) e si sceglie la fascia di gomme: economica, di qualità o premium.",s:[1]},
+  {id:"dove",n:"Dove e quando",d:"Indirizzo dell'auto, zona, giorno e una fascia di due ore: casa, ufficio o parcheggio.",p:["online"],s:[1]},
+  {id:"conferma",n:"Riepilogo e codice",d:"Prima della conferma c'è il totale voce per voce; dopo, un codice di prenotazione. Si paga a lavoro finito.",s:[2]}
+  ]},
+ {id:"traccia",n:"Segui l'intervento",d:"Con il codice si vede a che punto è il lavoro.",
+  you:"Riparazioni, consegne, pratiche: un codice e cinque tappe tolgono metà delle telefonate.",
+  shots:[["g-yes-traccia.jpg","Traccia",1]],
+  f:[
+  {id:"tappe",n:"Cinque tappe",d:"Ricevuta, confermata, in arrivo, al lavoro, fatto: lo stato si aggiorna quando il gommista avanza.",p:["riparazioni"],s:[0]}
+  ]},
+ {id:"partner",n:"Gommisti partner",d:"Chi fa il lavoro ha la sua area e sa quanto guadagna.",
+  you:"Una rete di tecnici, installatori o agenti esterni si coordina meglio se ognuno ha la sua agenda.",
+  shots:[["g-yes-partner.jpg","Diventa partner",1]],
+  f:[
+  {id:"candidatura",n:"Candidatura",d:"Una pagina spiega cosa riceve il gommista (officina mobile, interventi già prenotati, ricambi) e raccoglie la candidatura con zona ed esperienza.",s:[0]},
+  {id:"agenda",n:"Agenda e lavori disponibili",d:"Il partner vede i suoi interventi con indirizzo, veicolo, misura e note del cliente, e quelli liberi nella sua zona.",p:["giri"],s:[-1]},
+  {id:"compenso",n:"Quanto gli resta",d:"Su ogni intervento è scritto il compenso del partner; un tasto avvia il navigatore, un altro chiama il cliente.",p:["conti"]}
+  ]},
+ {id:"pannello",n:"Pannello di gestione",d:"Prenotazioni, partner, listino e simulazioni in un posto solo.",
+  you:"Quando i soldi di un lavoro si dividono tra più persone, il gestionale può fare la divisione da solo.",
+  shots:[["g-yes-admin.jpg","Panoramica",1],["g-yes-simulatore.jpg","Simulatore della rete",1]],
+  f:[
+  {id:"soldi",n:"Dove vanno i soldi",d:"Incassato, costo della merce, compenso dei partner e ricavo della piattaforma, con una barra che mostra la divisione.",p:["conti"],s:[0]},
+  {id:"assegna",n:"Assegnare gli interventi",d:"Ogni prenotazione si assegna a un partner e cambia stato, da nuova a completata."},
+  {id:"listino",n:"Listino e regole",d:"Prezzi delle gomme per fascia e diametro, manodopera per servizio, quota della piattaforma: cambi un numero e tutti i preventivi si aggiornano.",p:["conti","dasolo"]},
+  {id:"simulatore",n:"Simulatore della rete",d:"Quante officine, quanti interventi al giorno, quanti giorni: il simulatore calcola fatturato, ricavo della piattaforma e guadagno di ogni partner.",s:[1]}
+  ]}
+ ]};
+
+ const fanta={id:"fantasilandia",n:"Fantasilandia",k:"E-commerce per un negozio di giocattoli",who:"Negozio di giocattoli, Casavatore",st:"In costruzione",wip:1,logo:"logo-fantasilandia.jpg",cover:"g-fan-home.jpg",demo:"https://claude.ai/artifact/FXbaBGXaqrEjRbd5nSerbA",kinds:["web"],
+ intro:"Il negozio di giocattoli che si porta online: catalogo con carrello, offerte e pacchetti, un aiuto per scegliere il regalo, una raccolta punti che vale anche in negozio e tre giochi per i bambini.",
+ note:"Prototipo navigabile: prodotti, prezzi e punti sono di esempio.",
+ tags:["Catalogo e carrello","Idee regalo in tre tocchi","Raccolta punti"],
+ m:[
+ {id:"catalogo",n:"Catalogo e carrello",d:"I prodotti con filtri, scheda e carrello.",
+  you:"Ogni negozio con un assortimento ampio ha lo stesso problema: far trovare la cosa giusta in tre tocchi.",
+  shots:[["g-fan-catalogo.jpg","Catalogo"],["g-fan-prodotto.jpg","Scheda prodotto"]],
+  f:[
+  {id:"filtri",n:"Filtri per età, categoria e prezzo",d:"Fasce d'età in evidenza, categorie, tetto di prezzo e ordinamenti: consigliati, prezzo, sconto, novità.",p:["online"],s:[0,13,29.1]},
+  {id:"scheda",n:"Scheda prodotto",d:"Immagine con anteprima video, recensioni, prezzo, disponibilità in negozio, cosa si compra di solito insieme, e due tasti: aggiungi al carrello o ritira in un'ora.",s:[1,58,62]},
+  {id:"cerca",n:"Ricerca con suggerimenti",d:"Scrivi un gioco, una marca o un'età: i suggerimenti compaiono mentre scrivi.",s:[0,28,3.5]},
+  {id:"ritiro",n:"Prenoti online, ritiri in negozio",d:"L'ordine si può ritirare in un'ora alla cassa dedicata, oppure farselo consegnare nei comuni vicini.",p:["online"],s:[1]}
+  ]},
+ {id:"offerte",n:"Offerte e pacchetti",d:"Offerte della settimana e pacchetti pronti.",
+  you:"Vendere tre cose insieme con uno sconto è più facile se il sito fa il conto al posto del cliente.",
+  shots:[["g-fan-offerte.jpg","Offerte e pacchetti"],["g-fan-home.jpg","Il codice in prima pagina"]],
+  f:[
+  {id:"pronti",n:"Pacchetti pronti",d:"Kit nascita, festa di compleanno, scorta del mese: più prodotti con un prezzo solo, già scontato.",s:[0,18.1,35.3]},
+  {id:"benvenuto",n:"Codice di benvenuto",d:"Uno sconto sul primo ordine online, con il codice in evidenza in prima pagina.",s:[1,14,33.5]}
+  ]},
+ {id:"regali",n:"Idee regalo",d:"Un aiuto per chi non sa cosa comprare.",
+  you:"Un configuratore a tre domande funziona per regali, ricambi, abbonamenti, corsi.",
+  shots:[["g-fan-regali.jpg","Idee regalo"]],
+  f:[
+  {id:"tocchi",n:"Il regalo in tre tocchi",d:"Età del bambino, cosa gli piace, budget: escono le idee adatte, con la più adatta in cima.",p:["facile"],s:[0,28.6,33.2]},
+  {id:"componi",n:"Componi il tuo pacchetto",d:"Si scelgono i giochi da una lista: con tre scatta uno sconto, con cinque uno più alto, e la confezione regalo è compresa.",s:[0,28.6,82.1]}
+  ]},
+ {id:"monetine",n:"Monetine d'oro e giochi",d:"La raccolta punti che vale online e in negozio, e i giochi per i bambini.",
+  you:"Una raccolta punti legata agli acquisti veri riporta i clienti, online e al banco.",
+  shots:[["g-fan-monete.jpg","Monetine d'oro"],["g-fan-home.jpg","I giochi in prima pagina"]],
+  f:[
+  {id:"punti",n:"Una monetina per ogni euro",d:"Ogni euro speso, in negozio o sul sito, è una monetina; altre arrivano con l'iscrizione, con una recensione e nel mese del compleanno del bambino.",s:[0,54.3,84.7]},
+  {id:"premi",n:"Buoni e premi",d:"Le monetine diventano buoni sconto o premi da ritirare in negozio, e più se ne raccolgono più sale il livello.",s:[0,58,33.6]},
+  {id:"giochi",n:"Tre giochi per i bambini",d:"Memory, acchiappa le monetine, colora l'orsetto: ogni partita finita regala una monetina.",s:[1,21.6,50.1]}
+  ]}
+ ]};
+
+ const node={id:"node",n:"NODE",k:"Delivery senza commissioni",who:"Idea di piattaforma per il cibo a domicilio",st:"In costruzione",wip:1,logo:"logo-node.jpg",cover:"g-node-1.jpg",demo:"https://claude.ai/artifact/31Fw7SjJjd82QUXVpWX1RF",kinds:["app"],
+ intro:"Un'app di consegne a domicilio pensata al contrario delle solite: il ristorante non paga commissioni, il cliente paga la strada e il rider sa quanto guadagna prima di partire. Per ora ne esistono il racconto e il disegno delle tre interfacce.",
+ note:"Progetto in fase di idea: i numeri del racconto sono esempi.",
+ tags:["Zero commissioni al ristorante","Consegna a chilometro","Tre interfacce"],
+ m:[
+ {id:"idea",n:"L'idea",d:"Chi paga cosa, e perché.",
+  you:"Un modello di prezzo nuovo va spiegato in un minuto, prima ancora di costruire l'app.",
+  shots:[["g-node-3.jpg","Zero commissioni",1],["g-node-4.jpg","La consegna a chilometro",1],["g-node-6.jpg","Dove va ogni euro",1]],
+  f:[
+  {id:"zero",n:"Zero commissioni al ristorante",d:"Il ristorante incassa tutto il prezzo del cibo; il cliente lo paga come al locale, più la consegna.",s:[0]},
+  {id:"km",n:"La consegna a chilometro",d:"Una quota fissa più un tanto al chilometro, sulla distanza vera su strada: il costo si vede prima di ordinare.",p:["giri"],s:[1]},
+  {id:"euro",n:"Dove va ogni euro",d:"Per ogni ordine l'app mostra quanto va al ristorante, quanto al rider e quanto alla piattaforma.",p:["conti"],s:[2]}
+  ]},
+ {id:"tre",n:"Tre interfacce",d:"Cliente, ristorante e rider: ognuno con la sua schermata.",
+  you:"Quando un servizio mette insieme tre parti, ognuna ha bisogno della sua app, ma i dati sono gli stessi.",
+  shots:[["g-node-7.jpg","Lo schermo del rider",1]],
+  f:[
+  {id:"cliente",n:"Cliente",d:"Sceglie il locale, vede subito il costo della consegna fino a casa e segue il rider sulla mappa.",s:[-1]},
+  {id:"ristorante",n:"Ristorante",d:"Accetta l'ordine con un tocco e, quando è pronto, chiama il rider con un altro.",s:[-1]},
+  {id:"rider",n:"Rider",d:"Va online con un tocco, vede distanza, tempo e compenso prima di accettare la corsa, e le zone con più richieste.",s:[0]}
+  ]},
+ {id:"racconto",n:"Il racconto in otto schede",d:"La presentazione dell'idea, da sfogliare a tocchi come una storia.",
+  you:"Un'idea, un servizio nuovo, un listino: otto schede da inoltrare su WhatsApp arrivano dove una brochure non arriva.",
+  shots:[["g-node-1.jpg","La prima scheda",1]],
+  f:[
+  {id:"storia",n:"Formato storia",d:"Otto schede a tutto schermo che avanzano da sole o con un tocco, con la barra di avanzamento in alto.",s:[0]},
+  {id:"inoltra",n:"Da inoltrare",d:"L'ultima scheda ha i tasti per inoltrare su WhatsApp e copiare il link.",s:[-1]}
+  ]}
+ ]};
+
+ const at=GRIM.findIndex(s=>s.id==="semi");
+ GRIM.splice(at<0?GRIM.length:at+1,0,svuotami,stima);
+ GRIM.push(studiort,yes,fanta,node);
+})();
+
 /* ---------- mini demo delle funzioni (dati di esempio) ---------- */
 const DEMOS=(function(){
   const R={},q=(root,s)=>root.querySelector(s);
@@ -1943,7 +2319,7 @@ let openFormula=()=>{},addToFormula=()=>false;
   const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
   const store={get(k,d){try{const v=JSON.parse(localStorage.getItem(k));return v==null?d:v}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
   const FX={};let TOTAL=0;
-  GRIM.forEach(sy=>{sy.nf=0;sy.m.forEach(mo=>mo.f.forEach((f,i)=>{f.key=sy.id+'/'+mo.id+'/'+f.id;f.i=i;f.hay=norm(f.n+' '+f.d+' '+mo.n+' '+sy.n);FX[f.key]={sy,mo,f};sy.nf++;TOTAL++}))});
+  GRIM.forEach(sy=>{sy.nf=0;sy.m.forEach(mo=>{mo.sy=sy;mo.f.forEach((f,i)=>{f.key=sy.id+'/'+mo.id+'/'+f.id;f.i=i;f.hay=norm(f.n+' '+f.d+' '+mo.n+' '+sy.n);FX[f.key]={sy,mo,f};sy.nf++;TOTAL++})})});
   const ALL=Object.keys(FX).map(k=>FX[k]);
   let seen=new Set((store.get('tm_seen',[])||[]).filter(k=>FX[k]));
   let formula=(store.get('tm_formula',[])||[]).filter(k=>FX[k]);
@@ -1979,7 +2355,7 @@ let openFormula=()=>{},addToFormula=()=>false;
   }
   function paintPan(){
     const r=rank(seen.size);
-    frank.innerHTML='<b>'+esc(r.name)+'</b><span>'+plur(seen.size,'funzione scoperta','funzioni scoperte')+' su '+TOTAL+(r.next?'. Ne mancano '+(r.next[0]-seen.size)+' per diventare '+esc(r.next[1])+'.':'. Hai visto più di metà del grimorio.')+'</span><div class="pg2"><i style="width:'+(100*seen.size/TOTAL).toFixed(1)+'%"></i></div>';
+    frank.innerHTML='<b>'+esc(r.name)+'</b><span>'+plur(seen.size,'funzione scoperta','funzioni scoperte')+' su '+TOTAL+(r.next?'. Ne mancano '+(r.next[0]-seen.size)+' per diventare '+esc(r.next[1])+'.':'. È il grado più alto.')+'</span><div class="pg2"><i style="width:'+(100*seen.size/TOTAL).toFixed(1)+'%"></i></div>';
     if(!formula.length)flist.innerHTML='<p class="fempty">Ancora vuota. Apri un libro, scendi fino a una funzione e premi «Aggiungi alla formula»: qui si raccoglie ciò che vorresti nella tua azienda.</p>';
     else flist.innerHTML='<ul class="fitems">'+formula.map(k=>{const x=FX[k];return '<li><a href="#g/'+k+'"><small>'+esc(x.sy.n+' › '+x.mo.n)+'</small>'+esc(x.f.n)+'</a><button type="button" data-rm="'+k+'" aria-label="Togli '+esc(x.f.n)+'">×</button></li>'}).join('')+'</ul>';
     fsend.href='mailto:info@tecnomante.com?subject='+encodeURIComponent(formula.length?'La mia formula':'Nuovo progetto')+'&body='+encodeURIComponent(ftext());
@@ -2025,7 +2401,7 @@ let openFormula=()=>{},addToFormula=()=>false;
   }
   function paintTomes(){
     tomes.innerHTML=GRIM.filter(s=>s.big).map(tomeHTML).join('');
-    tomes2.innerHTML=GRIM.filter(s=>!s.big).map(tomeHTML).join('');
+    tomes2.innerHTML=GRIM.filter(s=>!s.big&&!s.wip).map(tomeHTML).join('');
     const mt=$('#gmapt'),mp=$('#gmap');
     if(mt&&mp){
       mt.textContent=seen.size?'La tua mappa: '+plur(seen.size,'stella accesa','stelle accese')+' su '+TOTAL+'. Ogni stella è una funzione.':'La tua mappa: '+TOTAL+' funzioni, '+TOTAL+' stelle ancora spente. Ogni funzione che apri ne accende una.';
@@ -2072,15 +2448,16 @@ let openFormula=()=>{},addToFormula=()=>false;
   gx.innerHTML='<div class="gxbar"><button class="gxb" id="gxback" type="button" aria-label="Sali di un livello">←<span>Indietro</span></button><nav class="gxcr" id="gxcr" aria-label="Percorso"></nav><div class="gxlv" id="gxlv"><span></span><b><i></i><i></i><i></i></b></div><button class="gxb" id="gxclose" type="button" aria-label="Chiudi il grimorio">✕<span>Chiudi</span></button></div><div class="gxbody" id="gxbody"><div class="gxin" id="gxin"></div></div>';
   D.body.appendChild(gx);
   const gxin=$('#gxin',gx),gxbody=$('#gxbody',gx),gxcr=$('#gxcr',gx),gxlv=$('#gxlv',gx);
-  const LV=['','Libro','Capitolo','Funzione'];
-  const level=r=>r.f?3:r.mo?2:1;
+  const LV=['Scaffale','Libro','Capitolo','Funzione'];
+  const real=sy=>sy.wip?'Schermata del prototipo':'Schermata vera';
+  const level=r=>r.kind?0:r.f?3:r.mo?2:1;
   const img=(f,alt,cls)=>'<img src="'+IMG+f+'" alt="'+esc(alt)+'"'+(cls?' class="'+cls+'"':'')+' loading="lazy">';
   function modCard(sy,mo,i){
     const sh=mo.shots[0],s=mo.f.filter(f=>seen.has(f.key)).length;
     return '<button type="button" class="gmod" data-go="'+sy.id+'/'+mo.id+'" style="animation-delay:'+(i*45)+'ms"><div class="th'+(sh&&sh[2]?' ph':'')+'">'+(sh?img(sh[0],''):HAT)+'</div><div class="tx"><b>'+esc(mo.n)+'</b><span>'+esc(mo.d)+'</span><em>'+plur(mo.f.length,'funzione','funzioni')+(s?', '+s+' scoperte':'')+'</em></div></button>';
   }
   function vSys(sy){
-    let h='<div class="gsh"><div><div class="gkd">// '+esc(sy.k.toLowerCase())+'</div><h2 class="gh1" id="gxh" tabindex="-1">'+esc(sy.n)+'</h2><p class="glead">'+esc(sy.intro)+'</p><p class="gnote">'+esc(sy.who)+'. '+esc(sy.st)+'.'+(sy.note?' '+esc(sy.note):'')+'</p>'+(sy.url?'<div class="gacts"><a class="btn g" href="'+sy.url+'" target="_blank" rel="noopener">Apri '+esc(sy.url.replace('https://',''))+'</a></div>':'')+'</div><div class="gstat"><div><b>'+sy.m.length+'</b><span>capitoli</span></div><div><b>'+sy.nf+'</b><span>funzioni</span></div><div><b>'+seenIn(sy)+'</b><span>scoperte da te</span></div></div></div>';
+    let h='<div class="gsh"><div>'+(sy.logo?'<img class="glogo" src="'+IMG+sy.logo+'" alt="Logo di '+esc(sy.n)+'" width="84" height="84">':'')+'<div class="gkd">// '+esc(sy.k.toLowerCase())+'</div><h2 class="gh1" id="gxh" tabindex="-1">'+esc(sy.n)+'</h2><p class="glead">'+esc(sy.intro)+'</p><p class="gnote">'+esc(sy.who)+'. '+esc(sy.st)+'.'+(sy.note?' '+esc(sy.note):'')+'</p>'+((sy.url||sy.demo)?'<div class="gacts">'+(sy.url?'<a class="btn g" href="'+sy.url+'" target="_blank" rel="noopener">Apri '+esc(sy.url.replace('https://',''))+'</a>':'')+(sy.links||[]).map(x=>'<a class="btn g" href="'+x[1]+'" target="_blank" rel="noopener">'+esc(x[0])+'</a>').join('')+(sy.demo?'<a class="btn g" href="'+sy.demo+'" target="_blank" rel="noopener">Guarda il prototipo</a>':'')+'</div>':'')+'</div><div class="gstat"><div><b>'+sy.m.length+'</b><span>capitoli</span></div><div><b>'+sy.nf+'</b><span>funzioni</span></div><div><b>'+seenIn(sy)+'</b><span>scoperte da te</span></div></div></div>';
     if(sy.flow)h+='<div class="gsub">'+esc(sy.flow.t)+'</div><div class="gflow" id="gflow">'+sy.flow.s.map(s=>'<button type="button" data-go="'+sy.id+'/'+sy.flow.to+'">'+esc(s)+'</button>').join('')+'</div>';
     h+='<div class="gsub">I capitoli</div><div class="gmods">'+sy.m.map((mo,i)=>modCard(sy,mo,i)).join('')+'</div>';
     h+='<div class="gyou"><b>// per la tua azienda</b><p>Ogni capitolo si chiude con la stessa domanda: cosa farebbe questa idea nel tuo lavoro? Scendi fino alle funzioni, aggiungi alla formula quelle che ti servono e mandacela.</p></div>';
@@ -2088,14 +2465,15 @@ let openFormula=()=>{},addToFormula=()=>false;
   }
   function shotHTML(mo,si){
     const sh=mo.shots[si];if(!sh)return '';
+    const sy=mo.sy,cap=real(sy),hasSp=!sh[2]&&mo.f.some(f=>f.s&&f.s.length>2&&f.s[0]===si);
     let h;
-    if(sh[2])h='<div class="gphone">'+img(sh[0],'Schermata vera: '+sh[1])+'</div>';
+    if(sh[2])h='<div class="gphone">'+img(sh[0],cap+': '+sh[1])+'</div>';
     else{
-      const spots=mo.f.map((f,i)=>f.s&&f.s[0]===si?'<button type="button" class="gspot'+(seen.has(f.key)?' seen':'')+'" data-go="'+f.key+'" data-ix="'+i+'" style="left:'+f.s[1]+'%;top:'+f.s[2]+'%;margin-top:'+(f.s[2]>12?'-34px':'8px')+'" aria-label="'+(i+1)+'. '+esc(f.n)+'">'+(i+1)+'</button>':'').join('');
-      h='<div class="gscroll"><div class="gshot">'+img(sh[0],'Schermata vera: '+sh[1])+spots+'</div></div>';
+      const spots=mo.f.map((f,i)=>f.s&&f.s.length>2&&f.s[0]===si?'<button type="button" class="gspot'+(seen.has(f.key)?' seen':'')+'" data-go="'+f.key+'" data-ix="'+i+'" style="left:'+f.s[1]+'%;top:'+f.s[2]+'%;margin-top:'+(f.s[2]>12?'-34px':'8px')+'" aria-label="'+(i+1)+'. '+esc(f.n)+'">'+(i+1)+'</button>':'').join('');
+      h='<div class="gscroll"><div class="gshot">'+img(sh[0],cap+': '+sh[1])+spots+'</div></div>';
     }
     if(mo.shots.length>1)h+='<div class="gthumbs" role="group" aria-label="Schermate di questo capitolo">'+mo.shots.map((x,i)=>'<button type="button" data-shot="'+i+'" class="'+(i===si?'on':'')+'" aria-pressed="'+(i===si)+'">'+esc(x[1])+'</button>').join('')+'</div>';
-    h+='<p class="gcap">Schermata vera. '+(sh[2]?'I dati inseriti sono di prova.':'I numeri sulla schermata portano alle funzioni.')+'</p>';
+    h+='<p class="gcap">'+(sy.wip?'Schermata del prototipo: i dati sono di esempio.':'Schermata vera.'+(sh[2]&&sy.phn?' '+sy.phn:''))+(hasSp?' I numeri sulla schermata portano alle funzioni.':'')+'</p>';
     return h;
   }
   function vMod(sy,mo){
@@ -2113,12 +2491,13 @@ let openFormula=()=>{},addToFormula=()=>false;
   function vFn(sy,mo,f){
     const inF=formula.includes(f.key),nx=nextOf(sy,mo,f),sh=f.s?mo.shots[f.s[0]]:mo.shots[0];
     let right='';
-    if(sh&&f.s&&!sh[2]){
+    const cap=real(sy);
+    if(sh&&f.s&&f.s.length>2&&!sh[2]){
       const Z=2.3,cl=v=>Math.max(0,Math.min(1,v)),px=cl((f.s[1]/100*Z-.5)/(Z-1)),py=cl((f.s[2]/100*Z-.5)/(Z-1));
       const mx=f.s[1]/100*Z-px*(Z-1),my=f.s[2]/100*Z-py*(Z-1);
-      right+='<div class="glens" role="img" aria-label="Dettaglio della schermata vera: '+esc(sh[1])+'" style="background-image:url('+IMG+sh[0]+');background-size:'+Math.round(Z*100)+'%;background-position:'+(px*100).toFixed(1)+'% '+(py*100).toFixed(1)+'%"><i class="gmark" style="left:'+(mx*100).toFixed(1)+'%;top:'+(my*100).toFixed(1)+'%"></i></div><p class="gcap">Un ingrandimento della schermata vera: '+esc(sh[1])+'.</p>';
+      right+='<div class="glens" role="img" aria-label="Dettaglio: '+esc(cap.toLowerCase()+', '+sh[1])+'" style="background-image:url('+IMG+sh[0]+');background-size:'+Math.round(Z*100)+'%;background-position:'+(px*100).toFixed(1)+'% '+(py*100).toFixed(1)+'%"><i class="gmark" style="left:'+(mx*100).toFixed(1)+'%;top:'+(my*100).toFixed(1)+'%"></i></div><p class="gcap">Un ingrandimento: '+esc(cap.toLowerCase()+', '+sh[1])+'.</p>';
     }else if(sh){
-      right+=(sh[2]?'<div class="gphone">'+img(sh[0],'Schermata vera: '+sh[1])+'</div>':'<div class="gscroll"><div class="gshot" style="min-width:0">'+img(sh[0],'Schermata vera: '+sh[1])+'</div></div>')+'<p class="gcap">Schermata vera: '+esc(sh[1])+'.</p>';
+      right+=(sh[2]?'<div class="gphone">'+img(sh[0],cap+': '+sh[1])+'</div>':'<div class="gscroll"><div class="gshot" style="min-width:0">'+img(sh[0],cap+': '+sh[1])+'</div></div>')+'<p class="gcap">'+esc(cap+': '+sh[1])+'.</p>';
     }
     let demo='';
     if(f.demo==='excel')demo='<div class="gdemo"><div class="dl">// prova tu</div><p class="d-out" style="margin:0 0 14px">Questa funzione ha una demo nel laboratorio: righe vere del catalogo che diventano schede. Puoi provarla anche con un tuo file Excel.</p><a class="btn" href="#laboratorio">Apri la demo</a></div>';
@@ -2127,39 +2506,54 @@ let openFormula=()=>{},addToFormula=()=>false;
     let h='<div class="gf'+(right?'':' solo')+'"><div class="ga"><div class="gkd">// '+esc(sy.n)+' › '+esc(mo.n)+', funzione '+(mo.f.indexOf(f)+1)+' di '+mo.f.length+'</div><h2 class="gh2" id="gxh" tabindex="-1">'+esc(f.n)+'</h2><p class="gd">'+esc(f.d)+'</p>'+(f.w?'<p class="gw">'+esc(f.w)+'</p>':'')+'<div class="gacts"><button type="button" class="btn'+(inF?' done':'')+'" id="gadd" aria-pressed="'+inF+'">'+(inF?'Nella tua formula ✓':'Aggiungi alla formula')+'</button><button type="button" class="btn g" data-go="'+nx.k+'">'+esc(nx.t)+' →</button></div></div>'+(right?'<div class="gb">'+right+'</div>':'')+'<div class="gc">'+demo+you+'</div></div>';
     return h;
   }
+  const kbook=sy=>'<a class="gkb" href="#g/'+sy.id+'"><span class="th'+(sy.logo?' lg':'')+'">'+img(sy.logo||sy.cover,'')+'</span><span class="tx"><b>'+esc(sy.n)+'</b><span>'+esc(sy.k)+'</span><em>'+sy.nf+' funzioni'+(sy.wip?', in costruzione':'')+'</em></span><span class="ch" aria-hidden="true">›</span></a>';
+  function vKind(K){
+    const books=GRIM.filter(s=>(s.kinds||[]).includes(K.id));
+    let h='<div class="gkd">// '+esc(K.tag)+'</div><h2 class="gh1" id="gxh" tabindex="-1">'+esc(K.n)+'</h2><p class="glead">'+esc(K.d)+'</p>';
+    if(K.pts)h+='<ul class="gpts">'+K.pts.map(x=>'<li><b>'+esc(x[0])+'</b><span>'+esc(x[1])+'</span></li>').join('')+'</ul>';
+    if(books.length)h+='<div class="gsub">'+esc(K.sub)+'</div><div class="gkbooks">'+books.map(kbook).join('')+'</div>';
+    const fx=(K.fx||[]).filter(k=>FX[k]);
+    if(fx.length)h+='<div class="gsub">'+esc(K.fxt)+'</div><div class="gfgrid">'+fx.map(k=>fcard(FX[k])).join('')+'</div>';
+    if(K.sites)h+='<div class="gsub">Online adesso</div><div class="gksites">'+K.sites.map(x=>'<a href="'+x[1]+'" target="_blank" rel="noopener">'+esc(x[0])+'</a>').join('')+'</div>';
+    h+='<div class="gyou"><b>// per la tua azienda</b><p>'+esc(K.you)+'</p><div class="gacts"><a class="btn" href="#contatti">Parliamone</a>'+(K.id==='care'?'<a class="btn g" href="#metodo">Come lavoriamo</a>':'')+'</div></div>';
+    return h;
+  }
   let cur=null,trail=[],lastY=0,direct=false,first=true,lastFocus=null,flowT=[],baseHash='';
   const BG=$$('header,main,footer');
   // il libro si apre dal punto in cui lo hai toccato
   D.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href^="#g/"]');if(a&&!cur){gx.style.setProperty('--ox',(e.clientX||window.innerWidth/2)+'px');gx.style.setProperty('--oy',(e.clientY||window.innerHeight/2)+'px')}},true);
   const countUp=b=>{const n=+b.textContent;if(RM||!(n>0))return;const t0=performance.now();const tick=t=>{const k=Math.min(1,(t-t0)/700);b.textContent=Math.round(n*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(tick)};b.textContent='0';requestAnimationFrame(tick)};
   function crumbs(r){
-    const parts=[['','Grimorio']];parts.push([r.sy.id,r.sy.n]);
-    if(r.mo)parts.push([r.sy.id+'/'+r.mo.id,r.mo.n]);if(r.f)parts.push([r.f.key,r.f.n]);
+    const parts=[['','Grimorio']];
+    if(r.kind)parts.push(['tipo/'+r.kind.id,r.kind.n]);
+    else{parts.push([r.sy.id,r.sy.n]);if(r.mo)parts.push([r.sy.id+'/'+r.mo.id,r.mo.n]);if(r.f)parts.push([r.f.key,r.f.n])}
     gxcr.innerHTML=parts.map((p,i)=>(i?'<i>›</i>':'')+'<button type="button"'+(i===parts.length-1?' aria-current="page"':' data-go="'+p[0]+'"')+'>'+esc(p[1])+'</button>').join('');
     const lv=level(r);gx.dataset.lv=lv;
-    $('span',gxlv).textContent='Livello '+lv+' di 3: '+LV[lv].toLowerCase();
+    $('span',gxlv).textContent=lv?'Livello '+lv+' di 3: '+LV[lv].toLowerCase():'Scaffale: '+r.kind.n.toLowerCase();
     $$('b i',gxlv).forEach((x,i)=>x.classList.toggle('on',i<lv));
   }
   function render(dir){
     const r=cur;if(!r)return;
     flowT.forEach(clearTimeout);flowT=[];
     crumbs(r);
-    gxin.innerHTML=r.f?vFn(r.sy,r.mo,r.f):r.mo?vMod(r.sy,r.mo):vSys(r.sy);
+    gxin.innerHTML=r.kind?vKind(r.kind):r.f?vFn(r.sy,r.mo,r.f):r.mo?vMod(r.sy,r.mo):vSys(r.sy);
     if(dir){gxin.classList.remove('down','up');void gxin.offsetWidth;gxin.classList.add(dir);gxbody.scrollTop=0}
     if(r.f){
       discover(r.f.key);
       const dm=$('#gdm',gxin);
       if(dm&&typeof DEMOS!=='undefined'&&DEMOS[r.f.demo]){try{DEMOS[r.f.demo](dm)}catch(err){dm.textContent='La demo non si è caricata.'}}
+    }else if(r.kind){once('kind','Scegli un libro: dentro trovi capitoli e funzioni.')
     }else if(!r.mo){
       if(dir)$$('.gstat b',gxin).forEach(countUp);
       const fl=$$('#gflow button',gxin);
       fl.forEach((b,i)=>flowT.push(setTimeout(()=>b.classList.add('lit'),RM?0:500+i*170)));
       once('sys','Tocca un capitolo per scendere di un livello.');
-    }else once('mod','I numeri sulla schermata sono funzioni: toccane uno.');
+    }else if(r.mo.f.some(f=>f.s&&f.s.length>2))once('mod','I numeri sulla schermata sono funzioni: toccane uno.');
     if(dir){const hd=$('#gxh',gxin);if(hd)hd.focus({preventScroll:true})}
   }
   function parse(h){
     const m=/^#g\/([\w-]+)(?:\/([\w-]+))?(?:\/([\w-]+))?\/?$/.exec(h||'');if(!m)return null;
+    if(m[1]==='tipo'){const k=typeof KINDS!=='undefined'&&KINDS.find(x=>x.id===m[2]);return k&&!m[3]?{kind:k}:null}
     const sy=GRIM.find(s=>s.id===m[1]);if(!sy)return null;
     const mo=m[2]?sy.m.find(x=>x.id===m[2]):null,f=mo&&m[3]?mo.f.find(x=>x.id===m[3]):null;
     return {sy,mo:mo||null,f:f||null};
@@ -2189,8 +2583,8 @@ let openFormula=()=>{},addToFormula=()=>false;
   }
   function goUp(){
     if(!cur)return;
-    const p=cur.f?cur.sy.id+'/'+cur.mo.id:cur.mo?cur.sy.id:'';
-    if(!p){exitGx();return}
+    const p=cur.kind?'':cur.f?cur.sy.id+'/'+cur.mo.id:cur.mo?cur.sy.id:'';
+    if(!p){if(!cur.kind&&trail.length>1&&/^#g\/tipo\//.test(trail[trail.length-2])){history.back();return}exitGx();return}
     const h='#g/'+p;
     if(trail.length>1&&trail[trail.length-2]===h)history.back();else location.hash=h;
   }
@@ -2225,6 +2619,7 @@ let openFormula=()=>{},addToFormula=()=>false;
     // frecce: avanti e indietro tra funzioni e capitoli
     if(!cur||pan.classList.contains('on')||(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')||e.altKey||e.ctrlKey||e.metaKey)return;
     if(/^(INPUT|TEXTAREA|SELECT)$/.test((e.target&&e.target.tagName)||''))return;
+    if(cur.kind)return;
     const fw=e.key==='ArrowRight',sy=cur.sy;let p='';
     if(cur.f){if(fw)p=nextOf(sy,cur.mo,cur.f).k;else{const i=cur.mo.f.indexOf(cur.f);p=i>0?cur.mo.f[i-1].key:sy.id+'/'+cur.mo.id}}
     else if(cur.mo){const m2=sy.m[sy.m.indexOf(cur.mo)+(fw?1:-1)];p=m2?sy.id+'/'+m2.id:sy.id}
@@ -2246,10 +2641,10 @@ let openFormula=()=>{},addToFormula=()=>false;
     let m;
     if((m=/^apri\s+(.+)$/.exec(v))){
       const q=norm(m[1]).replace(/\s+/g,''),sy=GRIM.find(s=>s.id.includes(q)||norm(s.n).replace(/\s+/g,'').includes(q));
-      if(sy){say('Apro '+sy.n+'.','m');location.hash='#g/'+sy.id}else say('Non trovo «'+m[1].slice(0,30)+'». Prova: apri rama, apri semi, apri wise.','m');
+      if(sy){say('Apro '+sy.n+'.','m');location.hash='#g/'+sy.id}else say('Non trovo «'+m[1].slice(0,30)+'». Prova: apri rama, apri semi, apri svuotami.','m');
       return true;
     }
-    if(v==='grimorio'||v==='libri'||v==='apri'){GRIM.forEach(s=>say(padr(s.id,9)+s.n+', '+s.nf+' funzioni'));say('Scrivi apri e il nome, per esempio apri rama.','m');return true}
+    if(v==='grimorio'||v==='libri'||v==='apri'){GRIM.forEach(s=>say(padr(s.id,15)+s.n+', '+s.nf+' funzioni'));say('Scrivi apri e il nome, per esempio apri rama.','m');return true}
     if((m=/^cerca\s+(.+)$/.exec(v))){
       const r=search(m[1]);
       if(!r.length)say('Nessuna funzione con «'+m[1].slice(0,30)+'».','m');
