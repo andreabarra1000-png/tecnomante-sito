@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pagina non trovata – Tecnomante</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0E1A2B">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'><path d='M60 12 L90 86 L30 86 Z' fill='%23EAF2F8'/><rect x='10' y='86' width='100' height='14' rx='7' fill='%234FD8EB'/><path d='M50 54 L59 61 L50 68' stroke='%230E1A2B' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' fill='none'/><path d='M64 69 L75 69' stroke='%230E1A2B' stroke-width='5' stroke-linecap='round'/><path d='M98 16 L101 26 L111 29 L101 32 L98 42 L95 32 L85 29 L95 26 Z' fill='%234FD8EB'/></svg>">
+<script>
+/*RINVII*/
+// Chi sbaglia l'indirizzo arriva comunque nel posto giusto.
+// dove('/contati') -> '/#contatti'; se niente somiglia abbastanza, null (resta la pagina qui sotto).
+function dove(path){
+  var T={
+    '/':['home','index','homepage','inizio','start','main','default','it','ita','en','eng','www','tecnomante','tecnomantedev'],
+    '/#portali':['siti','sito','portali','portale','link','online','sitionline','web'],
+    '/#servizi':['servizi','servizio','cosafacciamo','crm','gestionale','gestionali','app','programmi','programma','software','assistenza','negozi','ecommerce'],
+    '/#grimorio':['lavori','lavoro','grimorio','portfolio','progetti','progetto','libri','libro','clienti','works'],
+    '/#laboratorio':['prova','prove','provatu','laboratorio','lab','demo','excel'],
+    '/#terminale':['terminale','terminal','computer','domande','domanda','chiedi'],
+    '/#arcani':['carte','carta','arcani','tarocchi'],
+    '/#gioco':['gioco','gioca','giochi','game','bug','cacciaalbug'],
+    '/#metodo':['metodo','comelavoriamo','chisiamo','about','azienda'],
+    '/#cantiere':['cantiere','incostruzione','inarrivo','prossimamente'],
+    '/#contatti':['contatti','contatto','contattaci','scrivici','scrivi','preventivo','preventivi','email','mail','contact','contacts','telefono','info','parliamone'],
+    '/#g/rama':['rama','ramarappresentanze','rama2'],
+    '/#g/semi':['semi','semistore'],
+    '/#g/millyou':['millyou','contest'],
+    '/#g/popstop':['popstop','popstoph24','pop'],
+    '/#g/svuotami':['svuotami'],
+    '/#g/stimaveloce':['stimaveloce','stima'],
+    '/#g/studiort':['studiort'],
+    '/#g/yesgomme':['yesgomme','gomme'],
+    '/#g/fantasilandia':['fantasilandia','fantasylandia','giocattoli'],
+    '/#g/node':['node'],
+    'https://wise.tecnomante.com/':['wise','catalogo','wiseitalia','catalogowise']
+  };
+  var p;
+  try{p=decodeURIComponent(String(path||'/'))}catch(e){p=String(path||'/')}
+  p=p.toLowerCase();
+  if(p.normalize)p=p.normalize('NFD').replace(/[̀-ͯ]/g,'');
+  var seg=p.split('/').filter(function(x){return x&&x!=='.'&&x!=='..'});
+  if(!seg.length)return {to:'/'};
+  // /g/rama/oggi scritto senza il cancelletto: è una pagina dei libri
+  if(seg[0]==='g'&&seg.length>1){
+    var rest=seg.slice(1,4).map(function(x){return x.replace(/[^a-z0-9-]/g,'')}).filter(Boolean);
+    if(rest.length)return {to:'/#g/'+rest.join('/')};
+  }
+  var w=seg[0].replace(/\.(html?|php|aspx?|jsp)$/,'').replace(/[^a-z0-9]/g,'');
+  if(!w)return {to:'/'};
+  var k,i,best=null,bd=99,second=99;
+  for(k in T){for(i=0;i<T[k].length;i++){if(T[k][i]===w)return {to:k}}}
+  if(w.length<4)return null;
+  function dist(a,b){
+    var m=a.length,n=b.length,r=[],x,y,prev,tmp;
+    if(Math.abs(m-n)>3)return 9;
+    for(y=0;y<=n;y++)r[y]=y;
+    for(x=1;x<=m;x++){prev=r[0];r[0]=x;for(y=1;y<=n;y++){tmp=r[y];r[y]=Math.min(r[y]+1,r[y-1]+1,prev+(a.charAt(x-1)===b.charAt(y-1)?0:1));prev=tmp}}
+    return r[n];
+  }
+  for(k in T){
+    var dk=99;
+    for(i=0;i<T[k].length;i++){if(T[k][i].length>=4){var d=dist(w,T[k][i]);if(d<dk)dk=d}}
+    if(dk<bd){second=bd;bd=dk;best=k}else if(dk<second){second=dk}
+  }
+  var max=w.length<=5?1:(w.length<=8?2:3);
+  return (best&&bd<=max&&bd<second)?{to:best}:null;
+}
+/*FINE-RINVII*/
+(function(){var r=dove(location.pathname);if(r){document.documentElement.className='via';location.replace(r.to)}})();
+</script>
+<noscript><meta http-equiv="refresh" content="6;url=/"></noscript>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html.via body{visibility:hidden}
+body{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:28px 18px;background-color:#0E1A2B;background-image:radial-gradient(#22344C 1.6px,transparent 1.6px);background-size:30px 30px;color:#EAF2F8;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55}
+main{width:100%;max-width:560px}
+.marca{display:flex;align-items:center;gap:10px;margin-bottom:22px;color:#EAF2F8;text-decoration:none;font-weight:700;letter-spacing:.14em;font-size:15px}
+.marca em{color:#4FD8EB;font-style:normal}
+.win{background:#16263C;border:1px solid #23354D;border-radius:14px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.bar{display:flex;align-items:center;gap:7px;padding:11px 14px;border-bottom:1px solid #23354D;font:500 12px/1 "JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;color:#9FB3C8}
+.bar i{width:9px;height:9px;border-radius:50%;background:#23354D}
+.bar b{font-weight:500;margin-left:6px}
+.in{padding:22px 20px 24px}
+.cmd{font:500 13px/1.7 "JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;color:#9FB3C8;overflow-wrap:anywhere;margin-bottom:16px}
+.cmd b{color:#4FD8EB;font-weight:500}
+h1{font-size:clamp(26px,6.4vw,34px);line-height:1.15;letter-spacing:-.01em;margin-bottom:10px}
+p{color:#C8D6E4;font-size:16px}
+p b{color:#EAF2F8}
+.btn{display:inline-block;margin-top:20px;padding:13px 20px;border-radius:10px;background:#4FD8EB;color:#0E1A2B;font-weight:700;font-size:16px;text-decoration:none}
+.btn:hover{background:#7FE4F2}
+nav{display:flex;flex-wrap:wrap;gap:8px 10px;margin-top:18px}
+nav a{padding:9px 13px;border:1px solid #23354D;border-radius:9px;color:#EAF2F8;text-decoration:none;font-size:15px;font-weight:500}
+nav a:hover{border-color:#4FD8EB;color:#4FD8EB}
+a:focus-visible{outline:2px solid #4FD8EB;outline-offset:3px}
+</style></head>
+<body>
+<main>
+<a class="marca" href="/" aria-label="Tecnomante, pagina principale"><svg width="30" height="30" viewBox="0 0 120 120" aria-hidden="true"><path d="M60 12 L90 86 L30 86 Z" fill="#EAF2F8"/><rect x="10" y="86" width="100" height="14" rx="7" fill="#4FD8EB"/><path d="M50 54 L59 61 L50 68" stroke="#0E1A2B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M64 69 L75 69" stroke="#0E1A2B" stroke-width="5" stroke-linecap="round"/><path d="M98 16 L101 26 L111 29 L101 32 L98 42 L95 32 L85 29 L95 26 Z" fill="#4FD8EB"/></svg><span>TECNO<em>MANTE</em></span></a>
+<div class="win">
+<div class="bar" aria-hidden="true"><i></i><i></i><i></i><b>pagina non trovata</b></div>
+<div class="in">
+<div class="cmd" aria-hidden="true">&gt; apri <b id="che">questa pagina</b><br>&nbsp;&nbsp;non esiste</div>
+<h1>Questa pagina non c'è.</h1>
+<p>Forse l'indirizzo è scritto male. <span id="tra">Ti portiamo noi alla pagina principale.</span></p>
+<a class="btn" href="/">Vai alla pagina principale</a>
+<nav aria-label="Altre pagine"><a href="/#portali">Guarda i siti</a><a href="/#grimorio">Guarda i lavori</a><a href="/#contatti">Scrivici</a></nav>
+</div>
+</div>
+</main>
+<script>
+(function(){
+  if(document.documentElement.className==='via')return;
+  var che=document.getElementById('che'),tra=document.getElementById('tra'),n=6,t;
+  try{var p=decodeURIComponent(location.pathname);che.textContent=p.length>60?p.slice(0,57)+'…':p}catch(e){}
+  function scrivi(){tra.innerHTML='Tra <b>'+n+'</b> second'+(n===1?'o':'i')+' ti portiamo alla pagina principale.'}
+  function ferma(){if(t){clearInterval(t);t=0;tra.textContent='Scegli tu dove andare.'}}
+  scrivi();
+  t=setInterval(function(){n--;if(n<=0){clearInterval(t);location.replace('/')}else scrivi()},1000);
+  // chi sta scegliendo un'altra strada non viene portato via
+  document.addEventListener('keydown',ferma);
+  document.addEventListener('pointerdown',function(e){if(!e.target.closest||!e.target.closest('a'))ferma()});
+})();
+</script>
+</body></html>
